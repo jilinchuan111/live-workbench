@@ -114,7 +114,31 @@
    ],
    "transcript": "",
    "generated": "2026-12-01 16:14",
-   "file": "drafts/27_28考研江苏院校如何稳上岸？_2026_12_01_07_54_优化稿.md"
+   "file": "drafts/27_28考研江苏院校如何稳上岸？_2026_12_01_07_54_优化稿.md",
+   "raw": {
+    "file": "drafts/27_28考研江苏院校如何稳上岸？_2026_12_01_07_54_优化稿.raw.json",
+    "source": "full",
+    "duration": 6006,
+    "seg_count": 4125,
+    "review": {
+     "count": 51,
+     "gap_sec": 118,
+     "by_block": {
+      "opening": 1,
+      "topics": 12,
+      "retention": 6,
+      "lead": 4
+     },
+     "by_topic": [
+      2,
+      1,
+      2,
+      1,
+      1,
+      5
+     ]
+    }
+   }
   },
   {
    "id": "27_28考研江苏院校如何稳上岸_2026_11_30_09_46_优化稿",
@@ -187,7 +211,28 @@
    ],
    "transcript": "",
    "generated": "2026-12-01 16:14",
-   "file": "drafts/27_28考研江苏院校如何稳上岸_2026_11_30_09_46_优化稿.md"
+   "file": "drafts/27_28考研江苏院校如何稳上岸_2026_11_30_09_46_优化稿.md",
+   "raw": {
+    "file": "drafts/27_28考研江苏院校如何稳上岸_2026_11_30_09_46_优化稿.raw.json",
+    "source": "condensed",
+    "duration": 722,
+    "seg_count": 18,
+    "review": {
+     "count": 4,
+     "gap_sec": 180,
+     "by_block": {
+      "opening": 3,
+      "topics": 0,
+      "retention": 13,
+      "lead": 7
+     },
+     "by_topic": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
   }
  ]
 }

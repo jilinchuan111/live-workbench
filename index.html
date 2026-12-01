@@ -58562,6 +58562,18 @@ function renderDraftsList() {
 
   box.innerHTML = rows.map((d, i) => {
     const nTopic = (d.topics || []).length;
+    const nRet = (d.retention || []).length;
+    const nLead = (d.lead || []).length;
+    // 按实际内容拼摘要，缺哪段就如实标出来（不写「齐全」这种套话）
+    const noOpening = !d.opening || /^\s*本篇无此段/.test(d.opening);
+    const parts = [];
+    parts.push(noOpening ? '无开场' : '有开场');
+    parts.push(nTopic ? nTopic + ' 个主题' : '无主题');
+    parts.push(nRet ? '留人 ' + nRet : '无留人');
+    parts.push(nLead ? '引流 ' + nLead : '无引流');
+    const nTrans = (d.topics || []).filter(t => t.transition).length;
+    if (nTopic) parts.push(nTrans ? '衔接 ' + nTrans : '无衔接');
+    const summary = escHtml(d.date || '') + ' · ' + parts.join(' · ');
     const del = DELETED[d.id];
     const opBtn = (ADMIN_OK && !draftsState.trash)
       ? `<button class="btn mini draft-del" data-idx="${i}" style="margin-left:auto;color:#dc2626;border-color:#dc2626">删除</button>`
@@ -58576,7 +58588,7 @@ function renderDraftsList() {
         ${opBtn}
       </div>
       <div style="margin-top:6px;font-size:12px;color:var(--text3)">
-        ${escHtml(d.date || '')} · ${nTopic} 个主题 · 开场/论点/衔接/留人/引流齐全 · 主播拿来就能用
+        ${summary}
       </div>
     </div>`;
   }).join('');

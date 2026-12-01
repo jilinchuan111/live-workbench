@@ -269,7 +269,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
 </style>
-<script defer src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<!-- 云端调用改由同域桥接页 bridge.html 代发（跨域会被云服务 403），本页不再加载 SDK -->
 </head>
 <body>
 <div class="app">
@@ -57898,40 +57898,73 @@ async function fetchDrafts() {
   } catch (e) { return null; }
 }
 
-/* ===== 云端客户端（稿件删除状态 + 管理员钥匙）=====
-   SDK 用 defer 加载，可能晚于本脚本就绪；首次用到时再取，取不到就降级为「无删除记录」。
-   密码只写在云端函数 dd_admin_action 里，前端不存明文。 */
-let _cloud = null;
-function getCloud() {
-  if (_cloud) return _cloud;
-  try {
-    if (typeof WorkBuddyCloud === 'undefined') return null;
-    _cloud = WorkBuddyCloud.createWorkBuddyCloud({
-      endpoint: 'https://live-content-upload.app.workbuddy.host',
-      oauthRelayBaseUrl: 'https://www.workbuddy.cn/v2/as/genie-baas/oauth',
-      publishableKey: 'wbpk_Mf9hQ3ke8MZxHBmZ7oCCb8_pZulV8vMAM79IVtHmDhW9no8MyWFhgC5'
-    });
-  } catch (e) { _cloud = null; }
-  return _cloud;
+/* ===== 云端桥接（稿件删除状态 + 管理员钥匙）=====
+   为什么不用 SDK 直连：本页在 GitHub Pages（jilinchuan111.github.io），
+   云服务只认应用自身域名，跨域会被 403 access_denied 拦掉，前端只看到 Failed to fetch。
+   所以嵌入应用域名下的 bridge.html（同源，可正常调云），用 postMessage 代发请求。
+   密码只写在云端函数 dd_admin_action 里，本页与桥接页都不存明文。
+   2026-12-01 修：此前报「钥匙不对」实为跨域被拒，与钥匙无关。 */
+const BRIDGE_ORIGIN = 'https://live-content-upload.app.workbuddy.host';
+const BRIDGE_URL = BRIDGE_ORIGIN + '/bridge.html?sharecode=BXI6AJLPJQ';
+let _bridgeEl = null, _bridgeOk = false, _bridgeSeq = 0;
+let _bridgeQueue = [], _bridgeCb = new Map();
+
+function bridgeInit() {
+  if (_bridgeEl) return;
+  _bridgeEl = document.createElement('iframe');
+  _bridgeEl.src = BRIDGE_URL;
+  _bridgeEl.title = 'cloud-bridge';
+  _bridgeEl.setAttribute('aria-hidden', 'true');
+  _bridgeEl.style.cssText = 'position:absolute;left:-9999px;top:0;width:1px;height:1px;border:0;opacity:0';
+  document.body.appendChild(_bridgeEl);
+  window.addEventListener('message', function (e) {
+    if (e.origin !== BRIDGE_ORIGIN) return;
+    const d = e.data || {};
+    if (d.__wb_bridge === 'ready') {
+      _bridgeOk = true;
+      const q = _bridgeQueue; _bridgeQueue = [];
+      q.forEach(function (m) { try { _bridgeEl.contentWindow.postMessage(m, BRIDGE_ORIGIN); } catch (err) {} });
+      return;
+    }
+    if (d.__wb_bridge === 'reply') {
+      const cb = _bridgeCb.get(d.id);
+      if (cb) { _bridgeCb.delete(d.id); cb(d); }
+    }
+  });
 }
+
+function bridgeCall(action, payload, timeoutMs) {
+  bridgeInit();
+  return new Promise(function (resolve) {
+    const id = 'r' + (++_bridgeSeq);
+    _bridgeCb.set(id, resolve);
+    const m = { __wb_bridge: 'call', id: id, action: action, payload: payload || {} };
+    if (_bridgeOk) { try { _bridgeEl.contentWindow.postMessage(m, BRIDGE_ORIGIN); } catch (e) {} }
+    else _bridgeQueue.push(m);
+    setTimeout(function () {
+      if (_bridgeCb.has(id)) { _bridgeCb.delete(id); resolve({ ok: false, error: 'timeout' }); }
+    }, timeoutMs || 15000);
+  });
+}
+
 async function cloudReady(timeoutMs) {
+  bridgeInit();
   const t0 = Date.now();
   while (Date.now() - t0 < (timeoutMs || 20000)) {
-    const c = getCloud();
-    if (c) return c;
-    await new Promise(r => setTimeout(r, 300));
+    if (_bridgeOk) return true;
+    await new Promise(r => setTimeout(r, 250));
   }
-  return null;
+  return _bridgeOk;
 }
 
 async function fetchDeletions() {
-  const c = await cloudReady(20000);
-  if (!c) return {};
+  const ok = await cloudReady(8000);
+  if (!ok) return {};
   try {
-    const { data, error } = await c.database.from('draft_deletions').select('draft_id,title,host,action,operated_at');
-    if (error) return {};
+    const r = await bridgeCall('list_deletions', {}, 10000);
+    if (!r || !r.ok) return {};
     const m = {};
-    (data || []).forEach(r => { m[r.draft_id] = r; });
+    (r.rows || []).forEach(x => { m[x.draft_id] = x; });
     return m;
   } catch (e) { return {}; }
 }
@@ -58486,19 +58519,18 @@ function openAdminKey() {
   const submit = async () => {
     if (!pw || !pw.value) { if (hint) hint.textContent = '请输入钥匙'; return; }
     if (ok) { ok.disabled = true; ok.textContent = '校验中…'; }
-    const c = await cloudReady(20000);
-    if (!c) { if (hint) hint.textContent = '云端未就绪，请稍后重试'; if (ok) { ok.disabled = false; ok.textContent = '解锁'; } return; }
+    const ready = await cloudReady(20000);
+    if (!ready) { if (hint) hint.textContent = '云端桥接未就绪，请刷新重试'; if (ok) { ok.disabled = false; ok.textContent = '解锁'; } return; }
     try {
-      const { data, error } = await c.database.rpc('dd_admin_action', {
-        p_pw: pw.value, p_action: 'check', p_draft_id: '__check__'
-      });
-      if (!error && data && data.ok === true) {
+      const r = await bridgeCall('check', { pw: pw.value }, 12000);
+      if (r && r.ok) {
         ADMIN_OK = true;
         SESSION_PW = pw.value;
         const ov = document.getElementById('wb-modal'); if (ov) ov.style.display = 'none';
         renderDrafts();
       } else {
-        if (hint) hint.textContent = '钥匙不对，请重试';
+        if (hint) hint.textContent = (r && r.error && r.error !== 'wrong_key')
+          ? ('校验失败：' + r.error) : '钥匙不对，请重试';
         if (ok) { ok.disabled = false; ok.textContent = '解锁'; }
       }
     } catch (e) {
@@ -58530,13 +58562,11 @@ function toast(msg) {
 async function deleteDraft(d) {
   if (!ADMIN_OK) return;
   if (!window.confirm('确定删除这篇稿？删除后所有同事都看不到，可在回收站恢复。\n\n' + d.title)) return;
-  const c = await cloudReady(20000);
-  if (!c) { toast('云端未就绪，删除失败'); return; }
+  const ready = await cloudReady(20000);
+  if (!ready) { toast('云端桥接未就绪，删除失败'); return; }
   try {
-    const { data, error } = await c.database.rpc('dd_admin_action', {
-      p_pw: SESSION_PW, p_action: 'delete', p_draft_id: d.id, p_title: d.title, p_host: d.host || ''
-    });
-    if (!error && data && data.ok === true) {
+    const r = await bridgeCall('delete', { pw: SESSION_PW, id: d.id, title: d.title, host: d.host || '' }, 15000);
+    if (r && r.ok) {
       DELETED[d.id] = { draft_id: d.id, title: d.title, host: d.host, action: 'deleted', operated_at: new Date().toISOString() };
       renderDrafts(); toast('已删除，同事刷新后即不可见');
     } else {
@@ -58549,13 +58579,11 @@ async function deleteDraft(d) {
 
 async function restoreDraft(d) {
   if (!ADMIN_OK) return;
-  const c = await cloudReady(20000);
-  if (!c) { toast('云端未就绪，恢复失败'); return; }
+  const ready = await cloudReady(20000);
+  if (!ready) { toast('云端桥接未就绪，恢复失败'); return; }
   try {
-    const { data, error } = await c.database.rpc('dd_admin_action', {
-      p_pw: SESSION_PW, p_action: 'restore', p_draft_id: d.id
-    });
-    if (!error && data && data.ok === true) {
+    const r = await bridgeCall('restore', { pw: SESSION_PW, id: d.id }, 15000);
+    if (r && r.ok) {
       delete DELETED[d.id];
       renderDrafts(); toast('已恢复，稿件回到稿库');
     } else {

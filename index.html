@@ -67349,15 +67349,15 @@ function clampSelectionToData() {
   });
 }
 function syncFilterControls() {
-  const setOpts = (id, opts, value) => {
+  const setOpts = (id, opts, value, allLabel) => {
     const el = document.getElementById(id);
     if (!el) return;
-    el.innerHTML = opts.map(o => `<option value="${o}">${o}</option>`).join('');
+    el.innerHTML = opts.map(o => `<option value="${o}">${o === '__all__' ? allLabel : o}</option>`).join('');
     el.value = value;
   };
   const ms = (DATA.filters && DATA.filters.months) || [];
-  setOpts('acc-select', ['__all__'].concat((DATA.filters && DATA.filters.accounts) || []), state.account);
-  setOpts('host-select', ['__all__'].concat((DATA.filters && DATA.filters.hosts) || []), state.host);
+  setOpts('acc-select', ['__all__'].concat((DATA.filters && DATA.filters.accounts) || []), state.account, '全部账号');
+  setOpts('host-select', ['__all__'].concat((DATA.filters && DATA.filters.hosts) || []), state.host, '全部主播');
   setOpts('m-start', ms, state.mStart);
   setOpts('m-end', ms, state.mEnd);
   const st = (DATA.meta && DATA.meta.stats) || {};

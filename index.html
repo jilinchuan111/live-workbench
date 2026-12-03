@@ -453,20 +453,20 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
       <div class="summary-card" id="win-summary"></div>
     </div>
 
-    <!-- ============ 业绩归属（11 月赢单回溯） ============ -->
+    <!-- ============ 业绩归属（当月主播力量 + 赢单回溯 · 月度固定口径） ============ -->
     <div class="page" id="page-perf">
-      <div class="section-title"><span class="bar"></span>11 月主播力量与转化<span class="hint" id="perf-nov-hint"></span></div>
+      <div class="section-title"><span class="bar"></span>当月主播力量与转化<span class="hint" id="perf-nov-hint"></span></div>
       <div id="perf-kpi"></div>
 
       <div class="grid cols-2">
-        <div class="card"><h3>主播线索量 / 赢单数（11 月）</h3><div class="chart tall" id="ch-perf-nov-host"></div></div>
-        <div class="card"><h3>主播转化率 / 客单价（11 月）</h3><div class="chart tall" id="ch-perf-nov-rate"></div></div>
+        <div class="card"><h3>主播线索量 / 赢单数（当月）</h3><div class="chart tall" id="ch-perf-nov-host"></div></div>
+        <div class="card"><h3>主播转化率 / 客单价（当月）</h3><div class="chart tall" id="ch-perf-nov-rate"></div></div>
       </div>
 
-      <div class="section-title"><span class="bar"></span>11 月主播明细<span class="hint">按账号 + 主播拆分 · 场次线索沿用钉钉小风车，赢单/金额来自转化表</span></div>
+      <div class="section-title"><span class="bar"></span>当月主播明细<span class="hint">按账号 + 主播拆分 · 场次线索沿用钉钉小风车，赢单/金额来自转化表</span></div>
       <div class="card" id="perf-nov-table"></div>
 
-      <div class="section-title"><span class="bar"></span>11 月赢单的业绩归属（回溯 4–11 月场次）<span class="hint" id="perf-attr-hint"></span></div>
+      <div class="section-title"><span class="bar"></span>当月赢单的业绩归属（按线索来源场次回溯）<span class="hint" id="perf-attr-hint"></span></div>
       <div id="perf-attr-kpi"></div>
       <div class="grid cols-2">
         <div class="card"><h3>来源月份：订单数 / 业绩金额（右轴 · 万元）</h3><div class="chart tall" id="ch-perf-attr-month"></div></div>
@@ -477,7 +477,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
       <div class="section-title"><span class="bar"></span>与历史数据对比<span class="hint">同口径比当月；跨口径只看结构，不相减</span></div>
       <div class="card" id="perf-compare"></div>
 
-      <div class="section-title"><span class="bar"></span>场次级归属 Top 15<span class="hint">11 月赢单按来源场次归集 · 含 ¥0/¥1 权益包订单</span></div>
+      <div class="section-title"><span class="bar"></span>场次级归属 Top 15<span class="hint">当月赢单按来源场次归集 · 含 ¥0/¥1 权益包订单</span></div>
       <div class="card" id="perf-session-top"></div>
 
       <div class="section-title"><span class="bar"></span>总结分析与优化整改<span class="hint">三段式 · 可直接复制到周报/日报</span></div>
@@ -619,7 +619,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
   "title": "留资直播间工作台",
   "subtitle": "小风车留资为核心 · 场次可复盘 / 周期可对比 / 账号可拆分 / 投流可算账",
   "source": "钉钉小风车表(场次/线索) + 微信转化xlsx(2026-04~2026-11 赢单) 合并；2026-11 转化与业绩归属来自 2026-12-02 导出件",
-  "generated_at": "2026-12-03 09:31",
+  "generated_at": "2026-12-03 10:12",
   "stats": {
    "sessions": 1366,
    "hosts": 11,
@@ -651,7 +651,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "主播名沿用源表原始值，未做二次归并；「高分盛典」为单条记录，非主播。",
    "场次级赢单/金额已于 2026-09-02 按各月《转化业绩》各场次转化明细并入（键：主播+日期+直播时段），4–8月并入率≈100%；2026-09 无转化表，标记待核验。",
    "2026-11 赢单/金额已按「账号+主播+日期+时段」并入 133 场，合计 20 单 / ¥286,172；场次线索仍沿用钉钉小风车（2,842 条），与转化表匹配线索 2,822 条差 20 条（0.7%），两套口径分列不强行调和。",
-   "「业绩归属」页为 11 月赢单（83 单 / ¥1,633,008）按线索来源场次回溯到 2026-04~11，是单月成交的归属拆分，不等于各月当月赢单，不能与「成交转化」页按月数据直接相减。",
+   "「业绩归属」页为 2026-11 赢单（83 单 / ¥1,633,008）按线索来源场次回溯到 2026-04~2026-11，是单月成交的归属拆分，不等于各月当月赢单，不能与「成交转化」页按月数据直接相减；该口径自 2026-12 起固定为月度复盘标准口径。",
    "归属订单中含 17 笔 ¥0/¥1 的 1 元复试调剂 VIP 权益包订单，计入单数、几乎不影响金额；单均与转化率解读时需剔除或单列。"
   ],
   "ipLive": {
@@ -25528,7 +25528,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    }
   ],
   "source": "sessions 按(月份/主播/账号)实时重算；2026-04~2026-11 赢单/金额来自「直播线索转化统计结果」xlsx（各场次转化明细）注入",
-  "note": "按 (直播日期,主播,直播时段) 精确定位场次后写入；2026-04~2026-11 已注入；2026-11 来源：直播线索转化统计结果_20261202172349。另见 perf.attr：11 月赢单按来源场次回溯到 4–11 月的归属视图。"
+  "note": "按 (直播日期,主播,直播时段) 精确定位场次后写入；2026-04~2026-11 已注入；2026-11 来源：直播线索转化统计结果_20261202172349.xlsx。另见 perf.attr：2026-11 赢单按来源场次回溯到 2026-04~2026-11 的归属视图（月度复盘固定口径）。"
  },
  "ipLive": {
   "source": "钉钉在线表格「IP 数据总览」(node o14dA3GK8gzy14bKIEqQRQMPJ9ekBD76)，每日 10:00 自动同步",
@@ -29136,11 +29136,14 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
   ]
  },
  "perf": {
-  "source": "微信转化 xlsx（2026-12-02 导出）：直播线索转化统计结果_20261202172349 / 主播业绩归属统计结果_20261202172012",
+  "source": "微信转化 xlsx（2026-12-02 导出）：直播线索转化统计结果_20261202172349.xlsx / 主播业绩归属统计结果_20261202172012.xlsx",
   "updated_at": "2026-12-02",
+  "caliber": "monthly-attribution-v1",
   "nov": {
+   "month": "2026-11",
    "range": "2026-11-02 ~ 2026-11-30",
    "summary": {
+    "month": "2026-11",
     "sessions": 133,
     "leads": 2822,
     "win": 20,
@@ -30821,7 +30824,9 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    ]
   },
   "attr": {
+   "month": "2026-11",
    "summary": {
+    "month": "2026-11",
     "orders": 83,
     "amount": 1633008.0,
     "sessions": 79,
@@ -30830,8 +30835,8 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
     "aov": 19674.8,
     "crossMonthOrders": 63,
     "crossMonthAmount": 1346836.0,
-    "novOrders": 20,
-    "novAmount": 286172.0,
+    "monthOrders": 20,
+    "monthAmount": 286172.0,
     "packOrders": 17,
     "packAmount": 7.0,
     "paidOrders": 66,
@@ -31989,7 +31994,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
      "amount": 0.0
     }
    ],
-   "note": "统计对象=赢单时间在 2026-11 的订单（83 单），按线索来源场次回溯归属到 2026-04~11；不是各月当月赢单。"
+   "note": "统计对象=赢单时间在 2026-11 的订单（83 单），按线索来源场次回溯归属到 2026-04~2026-11；不是各月当月赢单。"
   }
  }
 }，离线 / file:// 打开时兜底
@@ -32000,7 +32005,7 @@ const SNAPSHOT = {
   "title": "留资直播间工作台",
   "subtitle": "小风车留资为核心 · 场次可复盘 / 周期可对比 / 账号可拆分 / 投流可算账",
   "source": "钉钉小风车表(场次/线索) + 微信转化xlsx(2026-04~2026-11 赢单) 合并；2026-11 转化与业绩归属来自 2026-12-02 导出件",
-  "generated_at": "2026-12-03 09:31",
+  "generated_at": "2026-12-03 10:12",
   "stats": {
    "sessions": 1366,
    "hosts": 11,
@@ -32032,7 +32037,7 @@ const SNAPSHOT = {
    "主播名沿用源表原始值，未做二次归并；「高分盛典」为单条记录，非主播。",
    "场次级赢单/金额已于 2026-09-02 按各月《转化业绩》各场次转化明细并入（键：主播+日期+直播时段），4–8月并入率≈100%；2026-09 无转化表，标记待核验。",
    "2026-11 赢单/金额已按「账号+主播+日期+时段」并入 133 场，合计 20 单 / ¥286,172；场次线索仍沿用钉钉小风车（2,842 条），与转化表匹配线索 2,822 条差 20 条（0.7%），两套口径分列不强行调和。",
-   "「业绩归属」页为 11 月赢单（83 单 / ¥1,633,008）按线索来源场次回溯到 2026-04~11，是单月成交的归属拆分，不等于各月当月赢单，不能与「成交转化」页按月数据直接相减。",
+   "「业绩归属」页为 2026-11 赢单（83 单 / ¥1,633,008）按线索来源场次回溯到 2026-04~2026-11，是单月成交的归属拆分，不等于各月当月赢单，不能与「成交转化」页按月数据直接相减；该口径自 2026-12 起固定为月度复盘标准口径。",
    "归属订单中含 17 笔 ¥0/¥1 的 1 元复试调剂 VIP 权益包订单，计入单数、几乎不影响金额；单均与转化率解读时需剔除或单列。"
   ],
   "ipLive": {
@@ -56909,7 +56914,7 @@ const SNAPSHOT = {
    }
   ],
   "source": "sessions 按(月份/主播/账号)实时重算；2026-04~2026-11 赢单/金额来自「直播线索转化统计结果」xlsx（各场次转化明细）注入",
-  "note": "按 (直播日期,主播,直播时段) 精确定位场次后写入；2026-04~2026-11 已注入；2026-11 来源：直播线索转化统计结果_20261202172349。另见 perf.attr：11 月赢单按来源场次回溯到 4–11 月的归属视图。"
+  "note": "按 (直播日期,主播,直播时段) 精确定位场次后写入；2026-04~2026-11 已注入；2026-11 来源：直播线索转化统计结果_20261202172349.xlsx。另见 perf.attr：2026-11 赢单按来源场次回溯到 2026-04~2026-11 的归属视图（月度复盘固定口径）。"
  },
  "ipLive": {
   "source": "钉钉在线表格「IP 数据总览」(node o14dA3GK8gzy14bKIEqQRQMPJ9ekBD76)，每日 10:00 自动同步",
@@ -60517,11 +60522,14 @@ const SNAPSHOT = {
   ]
  },
  "perf": {
-  "source": "微信转化 xlsx（2026-12-02 导出）：直播线索转化统计结果_20261202172349 / 主播业绩归属统计结果_20261202172012",
+  "source": "微信转化 xlsx（2026-12-02 导出）：直播线索转化统计结果_20261202172349.xlsx / 主播业绩归属统计结果_20261202172012.xlsx",
   "updated_at": "2026-12-02",
+  "caliber": "monthly-attribution-v1",
   "nov": {
+   "month": "2026-11",
    "range": "2026-11-02 ~ 2026-11-30",
    "summary": {
+    "month": "2026-11",
     "sessions": 133,
     "leads": 2822,
     "win": 20,
@@ -62202,7 +62210,9 @@ const SNAPSHOT = {
    ]
   },
   "attr": {
+   "month": "2026-11",
    "summary": {
+    "month": "2026-11",
     "orders": 83,
     "amount": 1633008.0,
     "sessions": 79,
@@ -62211,8 +62221,8 @@ const SNAPSHOT = {
     "aov": 19674.8,
     "crossMonthOrders": 63,
     "crossMonthAmount": 1346836.0,
-    "novOrders": 20,
-    "novAmount": 286172.0,
+    "monthOrders": 20,
+    "monthAmount": 286172.0,
     "packOrders": 17,
     "packAmount": 7.0,
     "paidOrders": 66,
@@ -63370,7 +63380,7 @@ const SNAPSHOT = {
      "amount": 0.0
     }
    ],
-   "note": "统计对象=赢单时间在 2026-11 的订单（83 单），按线索来源场次回溯归属到 2026-04~11；不是各月当月赢单。"
+   "note": "统计对象=赢单时间在 2026-11 的订单（83 单），按线索来源场次回溯归属到 2026-04~2026-11；不是各月当月赢单。"
   }
  }
 };
@@ -65695,7 +65705,7 @@ const PAGE_META = {
   account: ['账号复盘', '双账号拆分 · 同口径横向对比'],
   funnel: ['留资漏斗', '曝光 → 观看 → 互动 → 点击 → 线索 → 赢单成交 全链路转化'],
   win: ['成交转化', '赢单 / 成交金额 / 转化率 / 客单价 · 来源：各月直播线索转化统计'],
-  perf: ['业绩归属', '11 月主播力量与转化 · 11 月赢单按来源场次回溯 4–11 月 · 两套口径分开看'],
+  perf: ['业绩归属', '月度固定口径：当月赢单按线索来源场次回溯 · 与「当月赢单」并列、不相减'],
   iplive: ['IP 直播数据', ((DATA.ipLive && DATA.ipLive.people) ? Object.keys(DATA.ipLive.people).join(' / ') : 'IP 主播') + ' 直播表现 · 来源钉钉「IP 数据总览」'],
   actions: ['复盘行动追踪', '发现问题 → 制定措施 → 执行落地 → 效果验证'],
   drafts: ['话术优化稿库', ((typeof DRAFTS !== 'undefined' && DRAFTS.meta) ? ('共 ' + (DRAFTS.meta.count || 0) + ' 篇 · 每日 09:00 自动同步') : '录屏流水线产出 · 优化稿全文')],
@@ -66920,28 +66930,40 @@ function renderWin() {
   });
 }
 
-/* ============ 业绩归属（11 月主播力量 + 赢单回溯） ============ */
+/* ============ 业绩归属（当月主播力量 + 赢单回溯 · 月度固定口径） ============ */
 function renderPerf() {
   const p = DATA.perf;
   const hint = document.getElementById('perf-nov-hint');
   if (!p || !p.nov) {
-    ['perf-kpi', 'perf-attr-kpi'].forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = '<div class="card empty"><div class="e-title">暂无业绩归属数据</div><div class="e-desc">请确认 data.json 已包含 perf 数据块（2026-12-02 导出件）。</div></div>'; });
+    ['perf-kpi', 'perf-attr-kpi'].forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = '<div class="card empty"><div class="e-title">暂无业绩归属数据</div><div class="e-desc">请确认 data.json 已包含 perf 数据块（由 sync_perf_month.py 生成）。</div></div>'; });
     ['ch-perf-nov-host','ch-perf-nov-rate','ch-perf-attr-month','ch-perf-attr-host','perf-nov-table','perf-attr-table','perf-compare','perf-session-top'].forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = ''; });
     renderSummary('perf-summary', { data: '未加载到业绩归属数据。', issues: [], actions: [] });
     return;
   }
   const na = p.nov.summary, aa = p.attr.summary;
-  if (hint) hint.innerText = `${p.nov.range} · 固定快照，不随顶部筛选变化 · 来源：直播线索转化统计结果（2026-12-02 导出）`;
+
+  // 月份标签由数据驱动：月度复跑只换 data.json，前端不用改
+  const PM = p.nov.month || (p.nov.range || '').slice(0, 7) || '2026-11';
+  const PML = parseInt(PM.slice(5), 10) + ' 月';
+  const PV = (() => { const y = +PM.slice(0, 4), m = +PM.slice(5); return m === 1 ? (y - 1) + '-12' : y + '-' + String(m - 1).padStart(2, '0'); })();
+  const PVL = parseInt(PV.slice(5), 10) + ' 月';
+  const srcMonths = (p.attr.byMonth || []).map(x => x.m).sort();
+  const srcFirst = srcMonths.length ? (parseInt(srcMonths[0].slice(5), 10) + ' 月') : PML;
+  const monthOrd = aa.monthOrders != null ? aa.monthOrders : aa.novOrders;
+  const monthAmt = aa.monthAmount != null ? aa.monthAmount : aa.novAmount;
+  const expDate = p.updated_at || '';
+
+  if (hint) hint.innerText = `${p.nov.range} · 月度复盘固定口径 · 来源：直播线索转化统计结果（${expDate} 导出）`;
 
   // ---- KPI ----
   document.getElementById('perf-kpi').innerHTML = kpiGroups([
-    ['11 月主播力量', [
+    [`${PML}主播力量`, [
       kpi('直播场次', na.sessions, fmtNum),
       kpi('线索数', na.leads, fmtNum),
       kpi('场均线索', na.leadsPerSession, d1s),
       kpi('参与主播 / 开播天数', na.hosts + ' 位 / ' + na.days + ' 天', v => v),
     ]],
-    ['11 月转化结果', [
+    [`${PML}转化结果`, [
       kpi('赢单数', na.win, fmtNum),
       kpi('赢单金额', na.amount, fmtMoney),
       kpi('转化率（赢单/线索）', na.conv, fmtPct),
@@ -66980,7 +67002,7 @@ function renderPerf() {
     ]
   });
 
-  // ---- 11 月主播明细表 ----
+  // ---- 当月主播明细表 ----
   const novRows = p.nov.hosts.slice().sort((a, b) => b.leads - a.leads);
   document.getElementById('perf-nov-table').innerHTML = `<div class="tbl-wrap" style="max-height:720px"><table class="mom-table">
     <thead><tr><th>账号</th><th>主播</th><th class="num">场次</th><th class="num">线索</th><th class="num">场均线索</th><th class="num">赢单</th><th class="num">赢单金额</th><th class="num">转化率</th><th class="num">客单价</th></tr></thead>
@@ -66989,22 +67011,25 @@ function renderPerf() {
   </table></div>`;
 
   // ---- 归属 KPI ----
-  if (hint) hint.innerText += ' · 赢单金额与 2,842 条小风车线索为两套口径';
+  const byM = {}; (DATA.wins.byMonth || []).forEach(r => byM[r.m] = r);
+  const newM = {}; p.attr.byMonth.forEach(r => newM[r.m] = r);
+  const dgLeads = (byM[PM] || {}).leads || 0;
+  if (hint) hint.innerText += ` · 赢单金额与 ${fmtNum(dgLeads)} 条小风车线索为两套口径`;
   const attrHint = document.getElementById('perf-attr-hint');
-  if (attrHint) attrHint.innerText = `统计对象：赢单时间在 2026-11 的 ${aa.orders} 单，按线索来源场次回溯归属 · 来源：主播业绩归属统计结果（2026-12-02 导出）`;
+  if (attrHint) attrHint.innerText = `统计对象：赢单时间在 ${PM} 的 ${aa.orders} 单，按线索来源场次回溯归属 · 月度复盘固定口径 · 来源：主播业绩归属统计结果（${expDate} 导出）`;
   const ah = p.attr.hostTotal.slice().sort((a, b) => b.amount - a.amount);
   document.getElementById('perf-attr-kpi').innerHTML = kpiGroups([
-    ['11 月赢单归属', [
+    [`${PML}赢单归属`, [
       kpi('归属订单', aa.orders, fmtNum),
       kpi('归属业绩', aa.amount, fmtMoney),
       kpi('单均业绩', aa.aov, fmtMoney),
       kpi('覆盖来源场次', aa.sessions, fmtNum),
     ]],
     ['跨月结构', [
-      kpi('跨月归因订单（4–10 月场次）', aa.crossMonthOrders, fmtNum),
+      kpi(`跨月归因订单（${srcFirst}–${PVL}场次）`, aa.crossMonthOrders, fmtNum),
       kpi('跨月归因金额', aa.crossMonthAmount, fmtMoney),
-      kpi('当月场次贡献订单', aa.novOrders, fmtNum),
-      kpi('当月场次贡献金额', aa.novAmount, fmtMoney),
+      kpi('当月场次贡献订单', monthOrd, fmtNum),
+      kpi('当月场次贡献金额', monthAmt, fmtMoney),
     ]],
   ], 4);
 
@@ -67043,28 +67068,29 @@ function renderPerf() {
   </table></div>`;
 
   // ---- 与历史数据对比 ----
-  const byM = {}; (DATA.wins.byMonth || []).forEach(r => byM[r.m] = r);
-  const newM = {}; p.attr.byMonth.forEach(r => newM[r.m] = r);
-  const months = ["2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"];
-  const oct = byM['2026-10'] || { win: 0, amount: 0, leads: 0 };
-  const nov = byM['2026-11'] || { win: 0, amount: 0, leads: 0 };
-  const octAov = oct.win ? oct.amount / oct.win : null;
-  const novAov = nov.win ? nov.amount / nov.win : null;
-  const dAmt = oct.amount ? (nov.amount - oct.amount) / oct.amount : null;
-  const dWin = oct.win ? (nov.win - oct.win) / oct.win : null;
-  const dAov = (octAov && novAov) ? (novAov - octAov) / octAov : null;
-  const crossShare = aa.crossMonthAmount / aa.amount;
+  const months = (DATA.wins.byMonth || []).map(r => r.m).filter(m => m <= PM);
+  const pv = byM[PV] || { win: 0, amount: 0, leads: 0 };
+  const cu = byM[PM] || { win: 0, amount: 0, leads: 0 };
+  const pvAov = pv.win ? pv.amount / pv.win : null;
+  const cuAov = cu.win ? cu.amount / cu.win : null;
+  const dAmt = pv.amount ? (cu.amount - pv.amount) / pv.amount : null;
+  const dWin = pv.win ? (cu.win - pv.win) / pv.win : null;
+  const dAov = (pvAov && cuAov) ? (cuAov - pvAov) / pvAov : null;
+  const crossShare = aa.amount ? aa.crossMonthAmount / aa.amount : 0;
+  const prevAgg = months.filter(m => m < PM).reduce((a, m) => {
+    a.win += (byM[m] || {}).win || 0; a.amount += (byM[m] || {}).amount || 0; return a;
+  }, { win: 0, amount: 0 });
 
   const cmpRows = months.map(m => {
     const o = byM[m] || { win: 0, amount: 0 };
     const n = newM[m] || { orders: 0, amount: 0 };
-    return `<tr><td>${m.slice(5)}月${m === '2026-11' ? '（同月）' : ''}</td><td class="num">${fmtNum(o.win)}</td><td class="num">${fmtMoney(o.amount)}</td><td class="num">${fmtNum(n.orders)}</td><td class="num">${fmtMoney(n.amount)}</td></tr>`;
+    return `<tr><td>${m.slice(5)}月${m === PM ? '（同月）' : ''}</td><td class="num">${fmtNum(o.win)}</td><td class="num">${fmtMoney(o.amount)}</td><td class="num">${fmtNum(n.orders)}</td><td class="num">${fmtMoney(n.amount)}</td></tr>`;
   }).join('');
 
-  const octH = {}, novH = {};
-  (DATA.wins.byHost || []).forEach(r => { if (r.m === '2026-10') octH[r.host] = r; if (r.m === '2026-11') novH[r.host] = r; });
-  const hs = Array.from(new Set([...Object.keys(octH), ...Object.keys(novH)]));
-  const momRows = hs.map(h => ({ h, o: octH[h] || { win: 0, amount: 0 }, n: novH[h] || { win: 0, amount: 0 } }))
+  const pvH = {}, cuH = {};
+  (DATA.wins.byHost || []).forEach(r => { if (r.m === PV) pvH[r.host] = r; if (r.m === PM) cuH[r.host] = r; });
+  const hs = Array.from(new Set([...Object.keys(pvH), ...Object.keys(cuH)]));
+  const momRows = hs.map(h => ({ h, o: pvH[h] || { win: 0, amount: 0 }, n: cuH[h] || { win: 0, amount: 0 } }))
     .sort((a, b) => b.n.amount - a.n.amount)
     .map(x => {
       const d = x.o.amount ? (x.n.amount - x.o.amount) / x.o.amount : null;
@@ -67074,21 +67100,21 @@ function renderPerf() {
   document.getElementById('perf-compare').innerHTML = `
     <div class="grid cols-2">
       <div>
-        <h3 style="margin-top:0">当月成交：10 月 → 11 月（同口径）</h3>
+        <h3 style="margin-top:0">当月成交：${PVL} → ${PML}（同口径）</h3>
         <table class="mom-table" style="width:100%">
           <thead><tr><th>月份</th><th class="num">赢单</th><th class="num">金额</th><th class="num">客单价</th></tr></thead>
           <tbody>
-            <tr><td>2026-10</td><td class="num">${fmtNum(oct.win)}</td><td class="num">${fmtMoney(oct.amount)}</td><td class="num">${octAov ? fmtMoney(octAov) : '—'}</td></tr>
-            <tr><td>2026-11</td><td class="num">${fmtNum(nov.win)}</td><td class="num">${fmtMoney(nov.amount)}</td><td class="num">${novAov ? fmtMoney(novAov) : '—'}</td></tr>
+            <tr><td>${PV}</td><td class="num">${fmtNum(pv.win)}</td><td class="num">${fmtMoney(pv.amount)}</td><td class="num">${pvAov ? fmtMoney(pvAov) : '—'}</td></tr>
+            <tr><td>${PM}</td><td class="num">${fmtNum(cu.win)}</td><td class="num">${fmtMoney(cu.amount)}</td><td class="num">${cuAov ? fmtMoney(cuAov) : '—'}</td></tr>
             <tr><td><b>环比</b></td><td class="num ${dWin == null ? '' : (dWin > 0 ? 'up' : 'down')}">${dWin == null ? '—' : (dWin > 0 ? '+' : '') + (dWin * 100).toFixed(1) + '%'}</td><td class="num ${dAmt == null ? '' : (dAmt > 0 ? 'up' : 'down')}">${dAmt == null ? '—' : (dAmt > 0 ? '+' : '') + (dAmt * 100).toFixed(1) + '%'}</td><td class="num ${dAov == null ? '' : (dAov > 0 ? 'up' : 'down')}">${dAov == null ? '—' : (dAov > 0 ? '+' : '') + (dAov * 100).toFixed(1) + '%'}</td></tr>
           </tbody>
         </table>
-        <div class="hint" style="margin-top:8px;line-height:1.7">同口径均为「当月赢单」。11 月金额跌幅远大于单数跌幅，说明缺的是大额单，不是线索量（线索 ${fmtNum(oct.leads)} → ${fmtNum(nov.leads)}）。</div>
+        <div class="hint" style="margin-top:8px;line-height:1.7">同口径均为「当月赢单」。${PML}金额环比 ${dAmt == null ? '—' : (dAmt * 100).toFixed(1) + '%'}、单数环比 ${dWin == null ? '—' : (dWin * 100).toFixed(1) + '%'}${(dAmt != null && dWin != null && dAmt < dWin) ? '，金额跌幅大于单数跌幅，缺口在大额单' : ''}（线索 ${fmtNum(pv.leads)} → ${fmtNum(cu.leads)}）。</div>
       </div>
       <div>
-        <h3 style="margin-top:0">主播当月赢单金额：10 月 → 11 月</h3>
+        <h3 style="margin-top:0">主播当月赢单金额：${PVL} → ${PML}</h3>
         <div class="tbl-wrap" style="max-height:420px"><table class="mom-table">
-          <thead><tr><th>主播</th><th class="num">10月单</th><th class="num">10月金额</th><th class="num">11月单</th><th class="num">11月金额</th><th class="num">金额环比</th></tr></thead>
+          <thead><tr><th>主播</th><th class="num">${PVL}单</th><th class="num">${PVL}金额</th><th class="num">${PML}单</th><th class="num">${PML}金额</th><th class="num">金额环比</th></tr></thead>
           <tbody>${momRows}</tbody>
         </table></div>
       </div>
@@ -67096,13 +67122,14 @@ function renderPerf() {
     <div style="margin-top:16px;padding-top:14px;border-top:1px dashed var(--border)">
       <h3 style="margin-top:0">两套口径对照：不要直接相减</h3>
       <div class="tbl-wrap"><table class="mom-table">
-        <thead><tr><th>月份</th><th class="num">旧：当月赢单（各月转化表）</th><th class="num">旧：当月金额</th><th class="num">新：11 月赢单按来源月归属</th><th class="num">新：归属金额</th></tr></thead>
+        <thead><tr><th>月份</th><th class="num">旧：当月赢单（各月转化表）</th><th class="num">旧：当月金额</th><th class="num">新：${PML}赢单按来源月归属</th><th class="num">新：归属金额</th></tr></thead>
         <tbody>${cmpRows}</tbody>
       </table></div>
       <div class="hint" style="margin-top:8px;line-height:1.8">
-        旧口径 = 每个月「当月赢单」，4–10 月合计 375 单 / ¥12,575,954；新口径 = 只在 11 月赢单的 ${aa.orders} 单，按线索来源场次回溯到 4–11 月，合计 ${fmtNum(aa.orders)} 单 / ${fmtMoney(aa.amount)}。
-        两者统计的不是同一批订单（一个是各月当月成交，一个是 11 月单月成交的来源拆分），<b>不能相减当成「业绩掉了多少」</b>。
-        可用的结论只有一条：11 月成交里 ${fmtPct1(crossShare)} 的金额来自 4–10 月场次，历史内容有长尾贡献，但当期场次只贡献 ${fmtMoney(aa.novAmount)}（${fmtPct1(aa.novAmount / aa.amount)}）。
+        旧口径 = 每个月「当月赢单」，${srcFirst}–${PVL}合计 ${fmtNum(prevAgg.win)} 单 / ${fmtMoney(prevAgg.amount)}；新口径 = 只在 ${PML}赢单的 ${aa.orders} 单，按线索来源场次回溯到 ${srcFirst}–${PML}，合计 ${fmtNum(aa.orders)} 单 / ${fmtMoney(aa.amount)}。
+        两者统计的不是同一批订单（一个是各月当月成交，一个是 ${PML}单月成交的来源拆分），<b>不能相减当成「业绩掉了多少」</b>。
+        可用的结论只有一条：${PML}成交里 ${fmtPct1(crossShare)} 的金额来自 ${srcFirst}–${PVL}场次，历史内容有长尾贡献，但当期场次只贡献 ${fmtMoney(monthAmt)}（${fmtPct1(aa.amount ? monthAmt / aa.amount : 0)}）。
+        <br><b>口径状态：自 2026-12 起，「跨月归因」固定为月度复盘标准口径；「当月赢单」只用于短期环比。每月初导出两份 xlsx 后运行 sync_perf_month.py 即可复用本页。</b>
       </div>
     </div>`;
 
@@ -67118,23 +67145,35 @@ function renderPerf() {
   // ---- 总结 ----
   const topAmt = ah[0];
   const topOrd = ah.slice().sort((a, b) => b.orders - a.orders)[0];
-  const zeroHosts = nh.filter(x => x.win === 0).map(x => x.host);
+  const zeroHosts = nh.filter(x => x.win === 0);
+  const lowHosts = nh.filter(x => x.win === 0 || x.amount <= 1);
   const leadTxt = (topAmt && topOrd && topAmt.host === topOrd.host)
     ? `${topAmt.host} 归属 ${fmtMoney(topAmt.amount)}（${topAmt.orders} 单），金额与单量均第一`
     : `${topAmt ? topAmt.host + ' 归属 ' + fmtMoney(topAmt.amount) + '（' + topAmt.orders + '单）' : '—'}；${topOrd ? topOrd.host + ' 单量最多（' + topOrd.orders + '单 / ' + fmtMoney(topOrd.amount) + '）' : '—'}`;
+  const lowTxt = lowHosts.length
+    ? lowHosts.map(x => `${x.host}（${x.sessions} 场 ${x.win} 单${x.amount > 0 ? ' / ' + fmtMoney(x.amount) : ''}）`).join('、')
+    : '无 0 成交主播';
+  const leadDiff = dgLeads - na.leads;
+  const leadDiffTxt = leadDiff === 0
+    ? `与转化表匹配 ${fmtNum(na.leads)} 条一致`
+    : `与转化表匹配 ${fmtNum(na.leads)} 条${leadDiff > 0 ? '差' : '多'} ${fmtNum(Math.abs(leadDiff))} 条${dgLeads ? '（' + (Math.abs(leadDiff) / dgLeads * 100).toFixed(1) + '%）' : ''}`;
+  const topByAmt = nh.filter(x => x.win > 0).sort((a, b) => b.amount - a.amount).slice(0, 2);
+
   renderSummary('perf-summary', {
-    data: `11 月 ${fmtNum(na.sessions)} 场 / 线索 ${fmtNum(na.leads)} 条 / 赢单 <b>${fmtNum(na.win)}</b> 单 / 业绩 <b>${fmtMoney(na.amount)}</b>；转化率 ${fmtPct(na.conv)}，客单价 ${fmtMoney(na.aov)}。当月赢单金额环比 10 月 ${fmtMoney(oct.amount)} → ${fmtMoney(nov.amount)}（${dAmt == null ? '—' : (dAmt * 100).toFixed(1) + '%'}），单数 ${fmtNum(oct.win)} → ${fmtNum(nov.win)}（${dWin == null ? '—' : (dWin * 100).toFixed(1) + '%'}）；客单价 ${octAov ? fmtMoney(octAov) : '—'} → ${novAov ? fmtMoney(novAov) : '—'}。11 月 ${aa.orders} 单赢单中 ${aa.crossMonthOrders} 单（${fmtPct1(aa.crossMonthOrders / aa.orders)}）来自 4–10 月场次，贡献 ${fmtMoney(aa.crossMonthAmount)}（${fmtPct1(crossShare)}）。`,
+    data: `${PML}${fmtNum(na.sessions)} 场 / 线索 ${fmtNum(na.leads)} 条 / 赢单 <b>${fmtNum(na.win)}</b> 单 / 业绩 <b>${fmtMoney(na.amount)}</b>；转化率 ${fmtPct(na.conv)}，客单价 ${fmtMoney(na.aov)}。当月赢单金额环比 ${PVL} ${fmtMoney(pv.amount)} → ${fmtMoney(cu.amount)}（${dAmt == null ? '—' : (dAmt * 100).toFixed(1) + '%'}），单数 ${fmtNum(pv.win)} → ${fmtNum(cu.win)}（${dWin == null ? '—' : (dWin * 100).toFixed(1) + '%'}）；客单价 ${pvAov ? fmtMoney(pvAov) : '—'} → ${cuAov ? fmtMoney(cuAov) : '—'}。${PML}${aa.orders} 单赢单中 ${aa.crossMonthOrders} 单（${fmtPct1(aa.orders ? aa.crossMonthOrders / aa.orders : 0)}）来自 ${srcFirst}–${PVL}场次，贡献 ${fmtMoney(aa.crossMonthAmount)}（${fmtPct1(crossShare)}）。`,
     issues: [
-      `金额跌幅（${dAmt == null ? '—' : (dAmt * 100).toFixed(1) + '%'}）远大于单数跌幅（${dWin == null ? '—' : (dWin * 100).toFixed(1) + '%'}），缺口在大额单：10 月客单价 ${octAov ? fmtMoney(octAov) : '—'}，11 月 ${novAov ? fmtMoney(novAov) : '—'}。`,
-      `主播分化：${leadTxt}；大彬 9 场 0 单、郭剑 11 场 1 单且金额 ¥0，需单场诊断。${zeroHosts.length > 1 ? '当月 0 成交：' + zeroHosts.join('、') + '。' : ''}`,
-      `17 笔订单业绩 ≤¥1（1 元复试调剂 VIP 权益包），计入单数会把客单价从 ${fmtMoney(aa.paidAov)}（剔除后 ${aa.paidOrders} 单）拉低到 ${fmtMoney(aa.aov)}；单均与转化率解读需单列权益包。`,
-      `线索口径：钉钉小风车 11 月 2,842 条，转化表匹配 2,822 条，差 20 条（0.7%）；做端到端 ROI 前需统一分母。`,
+      `金额环比（${dAmt == null ? '—' : (dAmt * 100).toFixed(1) + '%'}）、单数环比（${dWin == null ? '—' : (dWin * 100).toFixed(1) + '%'}）${(dAmt != null && dWin != null && dAmt < dWin) ? '，跌幅远大于单数，缺口在大额单' : ''}：${PVL}客单价 ${pvAov ? fmtMoney(pvAov) : '—'}，${PML}${cuAov ? fmtMoney(cuAov) : '—'}。`,
+      `主播分化：${leadTxt}；低效主播 ${lowTxt}，需单场诊断。${zeroHosts.length > 1 ? '当月 0 成交：' + zeroHosts.map(x => x.host).join('、') + '。' : ''}`,
+      `${aa.packOrders} 笔订单业绩 ≤¥1（1 元复试调剂 VIP 权益包），计入单数会把客单价从 ${fmtMoney(aa.paidAov)}（剔除后 ${aa.paidOrders} 单）拉低到 ${fmtMoney(aa.aov)}；单均与转化率解读需单列权益包。`,
+      `线索口径：钉钉小风车 ${PML}${fmtNum(dgLeads)} 条，${leadDiffTxt}；做端到端 ROI 前需统一分母。`,
     ],
     actions: [
-      `把高苏皖（5 单 / ${fmtMoney(100520)}）与檀祥（5 单 / ${fmtMoney(80790)}）的高客单场次拆成话术模板，重点复制「大额单怎么接」，向波波、大彬的 1 元包升单链路移植。`,
-      `对大彬（9 场 0 单）、郭剑（11 场 1 单 ¥0）做单场承接诊断：留资质量 / 首跟时效 / 产品匹配三项分开看，不混在一起归因。`,
-      `用 ${aa.orders} 单归属数据反推 4–10 月高归属场次，挑 3 场做二次剪辑 / 复播；历史内容贡献了 ${fmtPct1(crossShare)} 的 11 月归属业绩，值得复用。`,
-      `统一线索分母（钉钉 2,842 vs 转化表 2,822），并在所有成交报表中单独标记 ¥0/¥1 权益包订单，避免客单价被稀释。`,
+      topByAmt.length
+        ? `把 ${topByAmt.map(x => `${x.host}（${x.win} 单 / ${fmtMoney(x.amount)}）`).join('、')} 的高客单场次拆成话术模板，重点复制「大额单怎么接」，向其余主播的 1 元包升单链路移植。`
+        : `当月无成交，先诊断线索质量与首跟时效，再谈话术复制。`,
+      `对低效主播（${lowHosts.length ? lowHosts.map(x => x.host).join('、') : '无'}）做单场承接诊断：留资质量 / 首跟时效 / 产品匹配三项分开看，不混在一起归因。`,
+      `用 ${aa.orders} 单归属数据反推 ${srcFirst}–${PVL}高归属场次，挑 3 场做二次剪辑 / 复播；历史内容贡献了 ${fmtPct1(crossShare)} 的 ${PML}归属业绩，值得复用。`,
+      `统一线索分母（钉钉 ${fmtNum(dgLeads)} vs 转化表 ${fmtNum(na.leads)}），并在所有成交报表中单独标记 ¥0/¥1 权益包订单，避免客单价被稀释。`,
     ]
   });
 }

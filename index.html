@@ -66976,7 +66976,7 @@ function renderPerf() {
     ],
     series: [
       { name: '转化率', type: 'bar', data: nh.map(x => +(x.conv * 100).toFixed(2)), barWidth: '34%', itemStyle: { color: ORANGE, borderRadius: [4, 4, 0, 0] }, label: { show: true, position: 'top', formatter: x => x.value + '%', color: '#646a73', fontSize: 10 } },
-      { name: '客单价', type: 'line', yAxisIndex: 1, data: nh.map(x => x.aov > 0 ? x.aov : null), itemStyle: { color: PURPLE }, lineStyle: { width: 2.2 }, endLabel: { show: false } },
+      { name: '客单价', type: 'line', yAxisIndex: 1, smooth: false, data: nh.map(x => x.aov > 0 ? x.aov : null), itemStyle: { color: PURPLE }, lineStyle: { width: 2.2 }, endLabel: { show: false } },
     ]
   });
 

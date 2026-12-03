@@ -41,7 +41,8 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-s
 /* ===== 顶栏 ===== */
 .topbar{background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
 .topbar .page-title{font-size:18px;font-weight:700;margin-right:auto;color:var(--text)}
-.topbar .page-title small{display:block;font-size:12px;font-weight:400;color:var(--text3)}
+/* 页面标题下的介绍副标题不展示（首页总览、主播复盘等统一隐藏） */
+.topbar .page-title small{display:none;font-size:12px;font-weight:400;color:var(--text3)}
 .filter-group{display:flex;align-items:center;gap:8px;flex-shrink:1;min-width:0;overflow-x:auto}
 .topbar-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex-shrink:0;white-space:nowrap}
 .filter-label{font-size:12px;color:var(--text3)}
@@ -265,7 +266,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 
 /* ============ 复制链接按钮 + 轻提示 toast ============ */
 /* 手动更新数据按钮：重新拉 data.json，不刷新整页、保留当前筛选 */
-.refresh-btn{margin-left:0;background:var(--elevated);border-color:var(--primary);color:var(--primary);font-weight:600;white-space:nowrap}
+.refresh-btn{margin-left:0;width:34px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:var(--elevated);border-color:var(--primary);color:var(--primary);font-size:18px;line-height:1;font-weight:600;white-space:nowrap}
 .refresh-btn:hover{background:var(--primary);color:#fff}
 .refresh-btn[disabled]{opacity:.55;cursor:wait;background:var(--elevated);color:var(--text3);border-color:var(--border)}
 .share-link-btn{margin-left:0;background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
@@ -304,7 +305,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 
   <main class="main">
     <header class="topbar">
-      <div class="page-title"><span id="page-title">首页总览</span><small id="page-subtitle">一眼控全盘 · 留资结果 + 流量转化 + 异常预警</small></div>
+      <div class="page-title"><span id="page-title">首页总览</span><small id="page-subtitle"></small></div>
       <div class="filter-group">
         <span class="filter-label">账号</span>
         <select class="select" id="acc-select"></select>
@@ -330,7 +331,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
         <input class="select" type="date" id="d-end" style="display:none">
       </div>
       <div class="topbar-actions">
-        <button class="btn refresh-btn" id="refresh-data-btn" type="button" title="重新读取最新发布的 data.json，保留当前月份/主播筛选，不打断操作">更新数据</button>
+        <button class="btn refresh-btn" id="refresh-data-btn" type="button" title="更新数据：重新读取最新发布的 data.json，保留当前月份/主播筛选，不打断操作">↻</button>
         <button class="btn share-link-btn" id="copy-link-btn" type="button" title="复制当前网页链接，发给任何人都能在浏览器打开">复制链接</button>
         <div id="data-status" class="data-status"></div>
       </div>
@@ -67391,7 +67392,7 @@ async function manualRefreshData() {
     if (state.page === 'drafts') renderDrafts();
     toast('已更新到 ' + (dataStamp || '最新数据') + (dataStamp === oldStamp ? '（数据未变化）' : ''));
   } finally {
-    if (btn) { btn.disabled = false; btn.textContent = '更新数据'; }
+    if (btn) { btn.disabled = false; btn.textContent = '↻'; }
   }
 }
 
@@ -67707,7 +67708,7 @@ function switchPage(page) {
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
   const [t, s] = PAGE_META[page];
   document.getElementById('page-title').innerText = t;
-  document.getElementById('page-subtitle').innerText = s;
+  document.getElementById('page-subtitle').innerText = '';  // 页面介绍副标题统一不展示
   renderPage(page);
 }
 function renderPage(page) {

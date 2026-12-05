@@ -41,7 +41,8 @@ body{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-s
 /* ===== 顶栏 ===== */
 .topbar{background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
 .topbar .page-title{font-size:18px;font-weight:700;margin-right:auto;color:var(--text)}
-.topbar .page-title small{display:block;font-size:12px;font-weight:400;color:var(--text3)}
+/* 页面标题下的介绍副标题不展示（首页总览、主播复盘等统一隐藏） */
+.topbar .page-title small{display:none;font-size:12px;font-weight:400;color:var(--text3)}
 .filter-group{display:flex;align-items:center;gap:8px;flex-shrink:1;min-width:0;overflow-x:auto}
 .topbar-actions{margin-left:auto;display:flex;align-items:center;gap:8px;flex-shrink:0;white-space:nowrap}
 .filter-label{font-size:12px;color:var(--text3)}
@@ -265,7 +266,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 
 /* ============ 复制链接按钮 + 轻提示 toast ============ */
 /* 手动更新数据按钮：重新拉 data.json，不刷新整页、保留当前筛选 */
-.refresh-btn{margin-left:0;background:var(--elevated);border-color:var(--primary);color:var(--primary);font-weight:600;white-space:nowrap}
+.refresh-btn{margin-left:0;width:34px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:var(--elevated);border-color:var(--primary);color:var(--primary);font-size:18px;line-height:1;font-weight:600;white-space:nowrap}
 .refresh-btn:hover{background:var(--primary);color:#fff}
 .refresh-btn[disabled]{opacity:.55;cursor:wait;background:var(--elevated);color:var(--text3);border-color:var(--border)}
 .share-link-btn{margin-left:0;background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
@@ -304,7 +305,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 
   <main class="main">
     <header class="topbar">
-      <div class="page-title"><span id="page-title">首页总览</span><small id="page-subtitle">一眼控全盘 · 留资结果 + 流量转化 + 异常预警</small></div>
+      <div class="page-title"><span id="page-title">首页总览</span><small id="page-subtitle"></small></div>
       <div class="filter-group">
         <span class="filter-label">账号</span>
         <select class="select" id="acc-select"></select>
@@ -330,7 +331,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
         <input class="select" type="date" id="d-end" style="display:none">
       </div>
       <div class="topbar-actions">
-        <button class="btn refresh-btn" id="refresh-data-btn" type="button" title="重新读取最新发布的 data.json，保留当前月份/主播筛选，不打断操作">更新数据</button>
+        <button class="btn refresh-btn" id="refresh-data-btn" type="button" title="更新数据：重新读取最新发布的 data.json，保留当前月份/主播筛选，不打断操作">↻</button>
         <button class="btn share-link-btn" id="copy-link-btn" type="button" title="复制当前网页链接，发给任何人都能在浏览器打开">复制链接</button>
         <div id="data-status" class="data-status"></div>
       </div>
@@ -627,16 +628,16 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
   "title": "留资直播间工作台",
   "subtitle": "小风车留资为核心 · 场次可复盘 / 周期可对比 / 账号可拆分 / 投流可算账",
   "source": "钉钉小风车表(场次/线索) + 微信转化xlsx(2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10, 2026-11 赢单) 合并",
-  "generated_at": "2026-12-03 13:59",
+  "generated_at": "2026-12-05 09:16",
   "stats": {
-   "sessions": 1376,
-   "hosts": 11,
+   "sessions": 1378,
+   "hosts": 10,
    "accounts": 3,
    "months": 9,
    "date_min": "2026-04-07",
-   "date_max": "2026-12-03",
-   "leads": 57226,
-   "cost": 3233858.83,
+   "date_max": "2026-12-04",
+   "leads": 57291,
+   "cost": 3240635.3,
    "win_total": 395,
    "amount_total": 12862126.23,
    "win_months_injected": [
@@ -3023,7 +3024,6 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
   "hosts": [
    "大彬",
    "居亚南",
-   "未知主播",
    "檀祥",
    "波波",
    "程大伟",
@@ -7487,15 +7487,15 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "d": "2026-12-03",
    "h": "波波",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "12:00-15:00",
+   "e": 131672,
+   "w": 8040,
+   "i": 177,
+   "c": 142,
+   "l": 29,
+   "al": 21,
+   "cst": 2692.7,
+   "du": 180,
    "win": 0,
    "amount": 0.0
   },
@@ -8924,18 +8924,18 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "amount": 0.0
   },
   {
-   "d": "2026-12-03",
-   "h": "未知主播",
+   "d": "2026-12-04",
+   "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "14:00-16:00",
+   "e": 55967,
+   "w": 3103,
+   "i": 53,
+   "c": 50,
+   "l": 10,
+   "al": 8,
+   "cst": 909.33,
+   "du": 120,
    "win": 0,
    "amount": 0.0
   },
@@ -13020,18 +13020,18 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "amount": 0.0
   },
   {
-   "d": "2026-12-03",
-   "h": "未知主播",
+   "d": "2026-12-04",
+   "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "8:30-10:00",
+   "e": 43277,
+   "w": 1822,
+   "i": 30,
+   "c": 22,
+   "l": 3,
+   "al": 2,
+   "cst": 648.56,
+   "du": 90,
    "win": 0,
    "amount": 0.0
   },
@@ -16416,7 +16416,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "h": "大彬",
    "a": "张雪峰团队考研优质讲座",
    "sl": "15:00-16:30",
-   "e": 2660,
+   "e": 26600,
    "w": 2203,
    "i": 27,
    "c": 36,
@@ -19368,6 +19368,22 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "al": 37,
    "cst": 4384.47,
    "du": 150,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
+   "d": "2026-12-04",
+   "h": "大彬",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "17:00-19:00",
+   "e": 69254,
+   "w": 3869,
+   "i": 61,
+   "c": 53,
+   "l": 10,
+   "al": 8,
+   "cst": 910.43,
+   "du": 120,
    "win": 0,
    "amount": 0.0
   },
@@ -23884,6 +23900,22 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "amount": 68698.0
   },
   {
+   "d": "2026-12-04",
+   "h": "檀祥",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "19:00-20:30",
+   "e": 47533,
+   "w": 2515,
+   "i": 30,
+   "c": 21,
+   "l": 3,
+   "al": 1,
+   "cst": 539.68,
+   "du": 90,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
    "d": "2026-10-30",
    "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
@@ -24351,15 +24383,15 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    "d": "2026-12-03",
    "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "15:00-17:00",
+   "e": 47368,
+   "w": 3002,
+   "i": 50,
+   "c": 31,
+   "l": 10,
+   "al": 9,
+   "cst": 1075.77,
+   "du": 120,
    "win": 0,
    "amount": 0.0
   },
@@ -25104,7 +25136,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    },
    {
     "m": "2026-12",
-    "leads": 158,
+    "leads": 223,
     "win": 0,
     "amount": 0
    }
@@ -25540,28 +25572,21 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    {
     "m": "2026-12",
     "host": "大彬",
-    "leads": 20,
-    "win": 0,
-    "amount": 0
-   },
-   {
-    "m": "2026-12",
-    "host": "未知主播",
-    "leads": 0,
+    "leads": 30,
     "win": 0,
     "amount": 0
    },
    {
     "m": "2026-12",
     "host": "檀祥",
-    "leads": 18,
+    "leads": 21,
     "win": 0,
     "amount": 0
    },
    {
     "m": "2026-12",
     "host": "波波",
-    "leads": 101,
+    "leads": 130,
     "win": 0,
     "amount": 0
    },
@@ -25575,7 +25600,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    {
     "m": "2026-12",
     "host": "高苏皖",
-    "leads": 10,
+    "leads": 33,
     "win": 0,
     "amount": 0
    }
@@ -25703,7 +25728,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
    {
     "m": "2026-12",
     "acc": "张雪峰团队考研优质讲座",
-    "leads": 66,
+    "leads": 131,
     "win": 0,
     "amount": 0
    }
@@ -25713,7 +25738,7 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
  },
  "ipLive": {
   "source": "钉钉在线表格「IP 数据总览」(node o14dA3GK8gzy14bKIEqQRQMPJ9ekBD76)，每日 10:00 自动同步",
-  "generated_at": "2026-12-03 13:59",
+  "generated_at": "2026-12-05 09:17",
   "people": {
    "郭剑": {
     "rows": [
@@ -26868,6 +26893,30 @@ var Fr={},Gr={};var Wr,Hr=function(){function t(t,e,n){var i=this;this._sleepAft
       "onlineRange": "13-21",
       "comments": 19,
       "fans": 1
+     },
+     {
+      "date": "2026-12-02",
+      "expo": 1868,
+      "enter": 554,
+      "enterRate": 29.66,
+      "enterRateRaw": 29.7,
+      "stay": 1.5,
+      "follow": 9,
+      "onlineRange": "15-23",
+      "comments": 15,
+      "fans": 2
+     },
+     {
+      "date": "2026-12-03",
+      "expo": 1241,
+      "enter": 239,
+      "enterRate": 19.26,
+      "enterRateRaw": 19.3,
+      "stay": 1.4,
+      "follow": 3,
+      "onlineRange": "13-15",
+      "comments": 12,
+      "fans": 0
      }
     ]
    },
@@ -32246,16 +32295,16 @@ const SNAPSHOT = {
   "title": "留资直播间工作台",
   "subtitle": "小风车留资为核心 · 场次可复盘 / 周期可对比 / 账号可拆分 / 投流可算账",
   "source": "钉钉小风车表(场次/线索) + 微信转化xlsx(2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10, 2026-11 赢单) 合并",
-  "generated_at": "2026-12-03 13:59",
+  "generated_at": "2026-12-05 09:16",
   "stats": {
-   "sessions": 1376,
-   "hosts": 11,
+   "sessions": 1378,
+   "hosts": 10,
    "accounts": 3,
    "months": 9,
    "date_min": "2026-04-07",
-   "date_max": "2026-12-03",
-   "leads": 57226,
-   "cost": 3233858.83,
+   "date_max": "2026-12-04",
+   "leads": 57291,
+   "cost": 3240635.3,
    "win_total": 395,
    "amount_total": 12862126.23,
    "win_months_injected": [
@@ -34642,7 +34691,6 @@ const SNAPSHOT = {
   "hosts": [
    "大彬",
    "居亚南",
-   "未知主播",
    "檀祥",
    "波波",
    "程大伟",
@@ -39106,15 +39154,15 @@ const SNAPSHOT = {
    "d": "2026-12-03",
    "h": "波波",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "12:00-15:00",
+   "e": 131672,
+   "w": 8040,
+   "i": 177,
+   "c": 142,
+   "l": 29,
+   "al": 21,
+   "cst": 2692.7,
+   "du": 180,
    "win": 0,
    "amount": 0.0
   },
@@ -40543,18 +40591,18 @@ const SNAPSHOT = {
    "amount": 0.0
   },
   {
-   "d": "2026-12-03",
-   "h": "未知主播",
+   "d": "2026-12-04",
+   "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "14:00-16:00",
+   "e": 55967,
+   "w": 3103,
+   "i": 53,
+   "c": 50,
+   "l": 10,
+   "al": 8,
+   "cst": 909.33,
+   "du": 120,
    "win": 0,
    "amount": 0.0
   },
@@ -44639,18 +44687,18 @@ const SNAPSHOT = {
    "amount": 0.0
   },
   {
-   "d": "2026-12-03",
-   "h": "未知主播",
+   "d": "2026-12-04",
+   "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "8:30-10:00",
+   "e": 43277,
+   "w": 1822,
+   "i": 30,
+   "c": 22,
+   "l": 3,
+   "al": 2,
+   "cst": 648.56,
+   "du": 90,
    "win": 0,
    "amount": 0.0
   },
@@ -48035,7 +48083,7 @@ const SNAPSHOT = {
    "h": "大彬",
    "a": "张雪峰团队考研优质讲座",
    "sl": "15:00-16:30",
-   "e": 2660,
+   "e": 26600,
    "w": 2203,
    "i": 27,
    "c": 36,
@@ -50987,6 +51035,22 @@ const SNAPSHOT = {
    "al": 37,
    "cst": 4384.47,
    "du": 150,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
+   "d": "2026-12-04",
+   "h": "大彬",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "17:00-19:00",
+   "e": 69254,
+   "w": 3869,
+   "i": 61,
+   "c": 53,
+   "l": 10,
+   "al": 8,
+   "cst": 910.43,
+   "du": 120,
    "win": 0,
    "amount": 0.0
   },
@@ -55503,6 +55567,22 @@ const SNAPSHOT = {
    "amount": 68698.0
   },
   {
+   "d": "2026-12-04",
+   "h": "檀祥",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "19:00-20:30",
+   "e": 47533,
+   "w": 2515,
+   "i": 30,
+   "c": 21,
+   "l": 3,
+   "al": 1,
+   "cst": 539.68,
+   "du": 90,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
    "d": "2026-10-30",
    "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
@@ -55970,15 +56050,15 @@ const SNAPSHOT = {
    "d": "2026-12-03",
    "h": "高苏皖",
    "a": "张雪峰团队考研优质讲座",
-   "sl": "未知时段",
-   "e": 0,
-   "w": 0,
-   "i": 0,
-   "c": 0,
-   "l": 0,
-   "al": 0,
-   "cst": 0,
-   "du": 0,
+   "sl": "15:00-17:00",
+   "e": 47368,
+   "w": 3002,
+   "i": 50,
+   "c": 31,
+   "l": 10,
+   "al": 9,
+   "cst": 1075.77,
+   "du": 120,
    "win": 0,
    "amount": 0.0
   },
@@ -56723,7 +56803,7 @@ const SNAPSHOT = {
    },
    {
     "m": "2026-12",
-    "leads": 158,
+    "leads": 223,
     "win": 0,
     "amount": 0
    }
@@ -57159,28 +57239,21 @@ const SNAPSHOT = {
    {
     "m": "2026-12",
     "host": "大彬",
-    "leads": 20,
-    "win": 0,
-    "amount": 0
-   },
-   {
-    "m": "2026-12",
-    "host": "未知主播",
-    "leads": 0,
+    "leads": 30,
     "win": 0,
     "amount": 0
    },
    {
     "m": "2026-12",
     "host": "檀祥",
-    "leads": 18,
+    "leads": 21,
     "win": 0,
     "amount": 0
    },
    {
     "m": "2026-12",
     "host": "波波",
-    "leads": 101,
+    "leads": 130,
     "win": 0,
     "amount": 0
    },
@@ -57194,7 +57267,7 @@ const SNAPSHOT = {
    {
     "m": "2026-12",
     "host": "高苏皖",
-    "leads": 10,
+    "leads": 33,
     "win": 0,
     "amount": 0
    }
@@ -57322,7 +57395,7 @@ const SNAPSHOT = {
    {
     "m": "2026-12",
     "acc": "张雪峰团队考研优质讲座",
-    "leads": 66,
+    "leads": 131,
     "win": 0,
     "amount": 0
    }
@@ -57332,7 +57405,7 @@ const SNAPSHOT = {
  },
  "ipLive": {
   "source": "钉钉在线表格「IP 数据总览」(node o14dA3GK8gzy14bKIEqQRQMPJ9ekBD76)，每日 10:00 自动同步",
-  "generated_at": "2026-12-03 13:59",
+  "generated_at": "2026-12-05 09:17",
   "people": {
    "郭剑": {
     "rows": [
@@ -58487,6 +58560,30 @@ const SNAPSHOT = {
       "onlineRange": "13-21",
       "comments": 19,
       "fans": 1
+     },
+     {
+      "date": "2026-12-02",
+      "expo": 1868,
+      "enter": 554,
+      "enterRate": 29.66,
+      "enterRateRaw": 29.7,
+      "stay": 1.5,
+      "follow": 9,
+      "onlineRange": "15-23",
+      "comments": 15,
+      "fans": 2
+     },
+     {
+      "date": "2026-12-03",
+      "expo": 1241,
+      "enter": 239,
+      "enterRate": 19.26,
+      "enterRateRaw": 19.3,
+      "stay": 1.4,
+      "follow": 3,
+      "onlineRange": "13-15",
+      "comments": 12,
+      "fans": 0
      }
     ]
    },
@@ -67349,15 +67446,15 @@ function clampSelectionToData() {
   });
 }
 function syncFilterControls() {
-  const setOpts = (id, opts, value) => {
+  const setOpts = (id, opts, value, allLabel) => {
     const el = document.getElementById(id);
     if (!el) return;
-    el.innerHTML = opts.map(o => `<option value="${o}">${o}</option>`).join('');
+    el.innerHTML = opts.map(o => `<option value="${o}">${o === '__all__' ? allLabel : o}</option>`).join('');
     el.value = value;
   };
   const ms = (DATA.filters && DATA.filters.months) || [];
-  setOpts('acc-select', ['__all__'].concat((DATA.filters && DATA.filters.accounts) || []), state.account);
-  setOpts('host-select', ['__all__'].concat((DATA.filters && DATA.filters.hosts) || []), state.host);
+  setOpts('acc-select', ['__all__'].concat((DATA.filters && DATA.filters.accounts) || []), state.account, '全部账号');
+  setOpts('host-select', ['__all__'].concat((DATA.filters && DATA.filters.hosts) || []), state.host, '全部主播');
   setOpts('m-start', ms, state.mStart);
   setOpts('m-end', ms, state.mEnd);
   const st = (DATA.meta && DATA.meta.stats) || {};
@@ -67391,7 +67488,7 @@ async function manualRefreshData() {
     if (state.page === 'drafts') renderDrafts();
     toast('已更新到 ' + (dataStamp || '最新数据') + (dataStamp === oldStamp ? '（数据未变化）' : ''));
   } finally {
-    if (btn) { btn.disabled = false; btn.textContent = '更新数据'; }
+    if (btn) { btn.disabled = false; btn.textContent = '↻'; }
   }
 }
 
@@ -67707,7 +67804,7 @@ function switchPage(page) {
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
   const [t, s] = PAGE_META[page];
   document.getElementById('page-title').innerText = t;
-  document.getElementById('page-subtitle').innerText = s;
+  document.getElementById('page-subtitle').innerText = '';  // 页面介绍副标题统一不展示
   renderPage(page);
 }
 function renderPage(page) {

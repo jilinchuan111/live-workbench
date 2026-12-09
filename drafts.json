@@ -2,8 +2,8 @@
  "meta": {
   "title": "话术优化稿库",
   "source": "C:\\抖音\\02_分析产出\\优化稿",
-  "generated_at": "2026-12-09 17:23",
-  "count": 67,
+  "generated_at": "2026-12-09 17:56",
+  "count": 68,
   "categories": {
    "考研": 63
   },
@@ -13062,6 +13062,73 @@
        "marks": [
         3640
        ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "同行直播间话术结构拆解与优化_2026-11-30（补原文）",
+   "name": "同行直播间话术结构拆解与优化_2026-11-30（补原文）.md",
+   "title": "同行直播间话术结构拆解与优化_2026-11-30（补原文）",
+   "host": "研途考研规划直播间/关心老师讲考研",
+   "date": "2026-11-30",
+   "category": "考研",
+   "qc_score": 90,
+   "qc_ok": true,
+   "opening": "",
+   "topics": [],
+   "retention": [],
+   "lead": [],
+   "transcript": "",
+   "generated": "2026-12-09 17:56",
+   "file": "drafts/同行直播间话术结构拆解与优化_2026-11-30（补原文）.md",
+   "raw": {
+    "file": "drafts/同行直播间话术结构拆解与优化_2026-11-30（补原文）.raw.json",
+    "source": "full",
+    "duration": 556,
+    "seg_count": 429,
+    "review": {
+     "count": 2,
+     "gap_sec": 278,
+     "marks": [
+      300,
+      449
+     ],
+     "by_block": {
+      "opening": 0,
+      "topics": 0,
+      "retention": 0,
+      "lead": 0
+     },
+     "by_topic": [],
+     "categories": {
+      "follow": {
+       "label": "点关注",
+       "count": 0,
+       "gap_sec": 0,
+       "marks": []
+      },
+      "comment": {
+       "label": "评论",
+       "count": 2,
+       "gap_sec": 278,
+       "marks": [
+        300,
+        449
+       ]
+      },
+      "group": {
+       "label": "进粉丝群",
+       "count": 0,
+       "gap_sec": 0,
+       "marks": []
+      },
+      "badge": {
+       "label": "亮灯牌",
+       "count": 0,
+       "gap_sec": 0,
+       "marks": []
       }
      }
     }

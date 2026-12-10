@@ -101524,12 +101524,27 @@ function actionHtml(s) {
     .replace(/&lt;span class=&quot;act-red&quot;&gt;/g, '<span style="color:#dc2626;font-weight:600">')
     .replace(/&lt;\/span&gt;/g, '</span>');
 }
+function reviewCounts(rv) {
+  if (!rv) return null;
+  // 兼容两套口径：旧 actions{follow:{count}} 与新 v1.2 categories{follow:{count}}。
+  const src = (rv.actions && ['关注','评论','进群','灯牌'].some(k => (rv.actions[k] || {}).count))
+    ? { '关注': '关注', '评论': '评论', '进群': '进群', '灯牌': '灯牌', _data: rv.actions }
+    : { '关注': 'follow', '评论': 'comment', '进群': 'group', '灯牌': 'badge', _data: rv.categories || {} };
+  const out = {};
+  ['关注','评论','进群','灯牌'].forEach(k => {
+    const key = src[k];
+    const v = src._data[key] || {};
+    out[k] = (v.count || 0);
+  });
+  return Object.values(out).some(n => n > 0) ? out : null;
+}
+
 function actionChips(rv) {
-  if (!rv || !rv.actions) return '';
-  return ['关注', '评论', '进群', '灯牌'].map((k) => {
-    const a = rv.actions[k] || {};
-    return a.count ? `<span class="chip" style="color:#b45309">${k}引导 ${a.count} 次</span>` : '';
-  }).filter(Boolean).join('');
+  const c = reviewCounts(rv);
+  if (!c) return '';
+  return ['关注', '评论', '进群', '灯牌'].map(k =>
+    c[k] ? `<span class="chip" style="color:#b45309">${k}引导 ${c[k]} 次</span>` : ''
+  ).filter(Boolean).join('');
 }
 
 function renderDrafts() {
@@ -101625,12 +101640,13 @@ function renderDraftsList() {
     parts.push(nLead ? '引流 ' + nLead : '无引流');
     const nTrans = (d.topics || []).filter(t => t.transition).length;
     if (nTopic) parts.push(nTrans ? '衔接 ' + nTrans : '无衔接');
+    const rvCounts = reviewCounts(d.raw && d.raw.review);
+    const hasRawFull = !!(d.raw && (d.raw.seg_count || (d.raw.source === 'full')));
     const summary = escHtml(d.date || '') + ' · ' + parts.join(' · ')
-      + (d.raw && d.raw.review && d.raw.review.actions
-        ? ' · ' + ['关注', '评论', '进群', '灯牌'].map(k =>
-            k + ' ' + ((d.raw.review.actions[k] || {}).count || 0) + ' 次').join(' / ')
+      + (rvCounts
+        ? ' · ' + ['关注', '评论', '进群', '灯牌'].map(k => k + ' ' + rvCounts[k] + ' 次').join(' / ')
           + (d.raw.source === 'condensed' ? '（关键节点版统计）' : '')
-        : (d.raw ? ' · 无逐字稿' : ''));
+        : (hasRawFull ? ' · 有逐字稿 ' + (d.raw.seg_count || '') + ' 句' : (d.raw ? ' · 无逐字稿' : '')));
     const del = DELETED[d.id];
     const opBtn = (ADMIN_OK && !draftsState.trash)
       ? `<button class="btn mini draft-del" data-idx="${i}" style="margin-left:auto;color:#dc2626;border-color:#dc2626">删除</button>`

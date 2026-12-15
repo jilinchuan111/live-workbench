@@ -317,13 +317,18 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 .wb-splash-word{width:146px;height:104px;background:var(--brand-logo) right center/auto 100% no-repeat;opacity:0}
 .wb-splash-spark{position:absolute;left:101px;top:8px;width:26px;height:26px;background:radial-gradient(circle,#fff3b0 0%,#ffc24d 46%,rgba(255,194,77,0) 72%);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;pointer-events:none}
 .wb-splash-sub{font-size:15px;font-weight:600;letter-spacing:4px;color:#3b4252;opacity:0}
+.wb-splash-slogans{display:flex;flex-direction:column;align-items:center;gap:5px;margin-top:-4px}
+.wb-splash-slogan{font-size:13px;letter-spacing:2.5px;color:#5b6573;opacity:0}
+.wb-splash-slogan.s2{font-size:12px;letter-spacing:1.2px;color:#8b94a3}
 .wb-splash-bar{width:132px;height:3px;border-radius:2px;background:rgba(91,79,232,.14);overflow:hidden}
 .wb-splash-bar i{display:block;height:100%;width:100%;border-radius:2px;background:linear-gradient(90deg,#8f86f5,#5B4FE8);transform:scaleX(0);transform-origin:left center}
 .wb-splash.show .wb-splash-mark{animation:splash-mark .85s cubic-bezier(.22,1.2,.36,1) both, uni-idle 2.2s .85s ease-in-out 1 forwards}
 .wb-splash.show .wb-splash-word{animation:splash-word .7s .12s cubic-bezier(.22,1,.36,1) both}
 .wb-splash.show .wb-splash-spark{animation:splash-spark 1.15s .55s ease-out both}
 .wb-splash.show .wb-splash-sub{animation:splash-up .6s .38s ease-out both}
-.wb-splash.show .wb-splash-bar i{animation:splash-bar 1.05s .18s cubic-bezier(.3,.7,.4,1) both}
+.wb-splash.show .wb-splash-slogan.s1{animation:splash-up .55s .58s ease-out both}
+.wb-splash.show .wb-splash-slogan.s2{animation:splash-up .55s .76s ease-out both}
+.wb-splash.show .wb-splash-bar i{animation:splash-bar 1.35s .18s cubic-bezier(.3,.7,.4,1) both}
 @keyframes splash-mark{0%{opacity:0;transform:translateY(14px) scale(.86) rotate(-7deg)}60%{opacity:1}100%{opacity:1;transform:translateY(0) scale(1) rotate(0)}}
 @keyframes splash-word{0%{opacity:0;transform:translateX(-14px)}100%{opacity:1;transform:translateX(0)}}
 @keyframes splash-up{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
@@ -348,6 +353,10 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
       <span class="wb-splash-spark"></span>
     </div>
     <div class="wb-splash-sub">留资直播间工作台</div>
+    <div class="wb-splash-slogans">
+      <span class="wb-splash-slogan s1">更懂考研，更懂你</span>
+      <span class="wb-splash-slogan s2">教育实现梦想，让人生有更多可能</span>
+    </div>
     <div class="wb-splash-bar"><i></i></div>
   </div>
 </div>
@@ -127164,7 +127173,7 @@ function playWbSplash() {
       setTimeout(function () { sp.classList.remove('show'); sp.classList.remove('leave'); }, 650);
     };
     sp.addEventListener('click', leave);
-    setTimeout(leave, 1200);
+    setTimeout(leave, 1800);
   } catch (e) {}
 }
 

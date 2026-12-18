@@ -1,33 +1,33 @@
 {
  "meta": {
-  "generated_at": "2026-12-17 09:16",
-  "source": "本地录屏目录弹幕（.ass，含时间码）· C:/抖音  + 同事云端上传 16 场",
-  "sessions": 115,
-  "comments_raw": 97133,
-  "comments_usable": 23604,
-  "comments_chat": 15036,
+  "generated_at": "2026-12-18 09:16",
+  "source": "本地录屏目录弹幕（.ass，含时间码）· C:/抖音  + 同事云端上传 31 场",
+  "sessions": 136,
+  "comments_raw": 103763,
+  "comments_usable": 25291,
+  "comments_chat": 17644,
   "date_min": "2026-11-29",
-  "date_max": "2026-12-17",
+  "date_max": "2026-12-18",
   "caliber": "评论按关键词归入话题方向；引导语、纯表情、单字应答、闲聊接话不计入话题占比；原句不改写"
  },
  "groups": [
   {
    "key": "school",
    "name": "考研择校方向",
-   "count": 7283,
-   "share": 30.9
+   "count": 7948,
+   "share": 31.4
   },
   {
    "key": "exam",
    "name": "考试内容方向",
-   "count": 7728,
-   "share": 32.7
+   "count": 8217,
+   "share": 32.5
   },
   {
    "key": "other",
    "name": "其他方向",
-   "count": 8593,
-   "share": 36.4
+   "count": 9126,
+   "share": 36.1
   }
  ],
  "topics": [
@@ -35,8 +35,8 @@
    "key": "school",
    "name": "院校与专业选择",
    "group": "school",
-   "count": 6282,
-   "share": 26.6,
+   "count": 6894,
+   "share": 27.3,
    "hosts": 10,
    "samples": [
     {
@@ -76,16 +76,16 @@
      "date": "2026-12-05"
     },
     {
+     "t": 5918,
+     "text": "老师，请问本科不是卓越工程师学院的，考研的时候可以报考其他好学校的卓越工程师学院的研究生吗？",
+     "host": "丁爽",
+     "date": "2026-12-17"
+    },
+    {
      "t": 1057,
      "text": "老师，我是成人函授辽宁师范汉语言专业书法童子功，想考美术与书法专业的研究生是不是最好的选择？",
      "host": "丁爽",
      "date": "2026-12-07"
-    },
-    {
-     "t": 1481,
-     "text": "老师您好，南京理工大学紫金学院的电气工程自动化男孩想考研能推荐一下江苏省的学校吗？能稳上的",
-     "host": "焦老师",
-     "date": "2026-12-04"
     }
    ]
   },
@@ -93,8 +93,8 @@
    "key": "reexam",
    "name": "复试与调剂",
    "group": "other",
-   "count": 3997,
-   "share": 16.9,
+   "count": 4209,
+   "share": 16.6,
    "hosts": 10,
    "samples": [
     {
@@ -151,8 +151,8 @@
    "key": "subject",
    "name": "科目内容与备考",
    "group": "exam",
-   "count": 3831,
-   "share": 16.2,
+   "count": 4024,
+   "share": 15.9,
    "hosts": 10,
    "samples": [
     {
@@ -209,8 +209,8 @@
    "key": "score",
    "name": "分数与分数线",
    "group": "exam",
-   "count": 2039,
-   "share": 8.6,
+   "count": 2266,
+   "share": 9.0,
    "hosts": 10,
    "samples": [
     {
@@ -244,6 +244,12 @@
      "date": "2026-12-06"
     },
     {
+     "t": 1423,
+     "text": "兰州理工大学新能源科学与工程报考中国石油大学的085802((专业学位)动力工程)研究生多少分",
+     "host": "焦老师",
+     "date": "2026-12-18"
+    },
+    {
      "t": 2799,
      "text": "老师您好，请问一下今年广西师范大学职业技术教育专业今年大概多少分能上岸",
      "host": "范老师",
@@ -254,12 +260,6 @@
      "text": "老师，河北科技大学药学专硕，多少分？现在专业测试才180，是不是很危险",
      "host": "方老师",
      "date": "2026-12-15"
-    },
-    {
-     "t": 362,
-     "text": "老师，做模拟卷120做真题130考研大体能考多少分，是数学和信号与系统",
-     "host": "焦老师",
-     "date": "2026-12-01"
     }
    ]
   },
@@ -267,8 +267,8 @@
    "key": "timeline",
    "name": "出分与时间节点",
    "group": "other",
-   "count": 1860,
-   "share": 7.9,
+   "count": 1948,
+   "share": 7.7,
    "hosts": 10,
    "samples": [
     {
@@ -325,8 +325,8 @@
    "key": "plan",
    "name": "备考阶段与时间规划",
    "group": "exam",
-   "count": 1858,
-   "share": 7.9,
+   "count": 1927,
+   "share": 7.6,
    "hosts": 9,
    "samples": [
     {
@@ -383,8 +383,8 @@
    "key": "prep",
    "name": "考前准备与考场事项",
    "group": "other",
-   "count": 1220,
-   "share": 5.2,
+   "count": 1367,
+   "share": 5.4,
    "hosts": 10,
    "samples": [
     {
@@ -441,7 +441,7 @@
    "key": "quota",
    "name": "招生计划与扩招缩招",
    "group": "school",
-   "count": 1001,
+   "count": 1054,
    "share": 4.2,
    "hosts": 10,
    "samples": [
@@ -499,8 +499,8 @@
    "key": "employment",
    "name": "就业前景与性价比",
    "group": "other",
-   "count": 632,
-   "share": 2.7,
+   "count": 646,
+   "share": 2.6,
    "hosts": 10,
    "samples": [
     {
@@ -508,6 +508,12 @@
      "text": "老师孩子学的是大理，错大学报了社工，在青岛科技大学可以转专业吗？哪个专业比较好就业谢谢老师",
      "host": "丁爽",
      "date": "2026-12-15"
+    },
+    {
+     "t": 237,
+     "text": "老师本科电子信息工程考研推荐考0854什么专业 我准备新一代电子信息技术但是就业怎么样",
+     "host": "新东方考研说",
+     "date": "2026-12-16"
     },
     {
      "t": 119,
@@ -544,12 +550,6 @@
      "text": "老师材料专业可以垮考别得专业吗？这个材料专业就业前景怎么样？？？",
      "host": "丁爽",
      "date": "2026-12-08"
-    },
-    {
-     "t": 981,
-     "text": "上海商学院经济统计学如果想读研有什么好上岸的学校推荐，这个专业本科是不是比较难就业",
-     "host": "丁爽",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -557,8 +557,8 @@
    "key": "course",
    "name": "课程资料与报班",
    "group": "other",
-   "count": 337,
-   "share": 1.4,
+   "count": 368,
+   "share": 1.5,
    "hosts": 9,
    "samples": [
     {
@@ -592,6 +592,12 @@
      "date": "2026-12-17"
     },
     {
+     "t": 1793,
+     "text": "学校有课程怎么了线下班",
+     "host": "关心老师",
+     "date": "2026-12-17"
+    },
+    {
      "t": 2747,
      "text": "老师羽绒服上的链接可以进安检吗羽绒服都是拉链的",
      "host": "范老师",
@@ -602,12 +608,6 @@
      "text": "老师好，是添加那个祝老师去领取吗？非凡考研。",
      "host": "范老师",
      "date": "2026-12-05"
-    },
-    {
-     "t": 5234,
-     "text": "孩子没报班，老师讲的这些内容，孩子知道吗？",
-     "host": "范老师",
-     "date": "2026-12-05"
     }
    ]
   },
@@ -615,8 +615,8 @@
    "key": "policy",
    "name": "报考政策与流程",
    "group": "other",
-   "count": 313,
-   "share": 1.3,
+   "count": 347,
+   "share": 1.4,
    "hosts": 10,
    "samples": [
     {
@@ -650,6 +650,12 @@
      "date": "2026-12-15"
     },
     {
+     "t": 1306,
+     "text": "搞择校对学历有门槛要求吗？没有的话，我也想跟老关抢生意",
+     "host": "关心老师",
+     "date": "2026-12-16"
+    },
+    {
      "t": 2384,
      "text": "报考的学校招生办知道报名人数吗老师",
      "host": "焦老师",
@@ -660,12 +666,6 @@
      "text": "范老师南京的教育考试院今下午通知了考场和教室和分布图，但没有座位号，怎么查座位号",
      "host": "范老师",
      "date": "2026-12-16"
-    },
-    {
-     "t": 9319,
-     "text": "卢老师学校招生报名人数能查到了吗",
-     "host": "卢修杰",
-     "date": "2026-12-08"
     }
    ]
   },
@@ -673,9 +673,9 @@
    "key": "basics",
    "name": "考研认知与难度判断",
    "group": "other",
-   "count": 234,
+   "count": 241,
    "share": 1.0,
-   "hosts": 8,
+   "hosts": 9,
    "samples": [
     {
      "t": 864,
@@ -1241,60 +1241,90 @@
   },
   {
    "date": "2026-12-16",
-   "usable": 1677,
+   "usable": 2090,
    "groups": {
-    "school": 433,
-    "exam": 643,
-    "other": 601
+    "school": 668,
+    "exam": 741,
+    "other": 681
    },
    "top": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 381
+     "count": 614
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 330
+     "count": 380
     },
     {
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 251
+     "count": 286
     }
    ],
-   "sessions": 14
+   "sessions": 21
   },
   {
    "date": "2026-12-17",
-   "usable": 198,
+   "usable": 1113,
    "groups": {
-    "school": 80,
-    "exam": 65,
-    "other": 53
+    "school": 372,
+    "exam": 354,
+    "other": 387
    },
    "top": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 65
-    },
-    {
-     "key": "score",
-     "name": "分数与分数线",
-     "group": "exam",
-     "count": 29
+     "count": 320
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 28
+     "count": 155
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 151
+    }
+   ],
+   "sessions": 14
+  },
+  {
+   "date": "2026-12-18",
+   "usable": 359,
+   "groups": {
+    "school": 138,
+    "exam": 102,
+    "other": 119
+   },
+   "top": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 124
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 68
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 53
     }
    ],
    "sessions": 2
@@ -1303,43 +1333,43 @@
  "hosts": [
   {
    "host": "焦老师",
-   "sessions": 31,
-   "usable": 8811,
+   "sessions": 32,
+   "usable": 9162,
    "groups": {
-    "school": 1872,
-    "exam": 3550,
-    "other": 3389
+    "school": 2002,
+    "exam": 3639,
+    "other": 3521
    },
    "topics": [
     {
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 2110
+     "count": 2170
     },
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 1629
+     "count": 1742
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 1495
+     "count": 1512
     },
     {
      "key": "plan",
      "name": "备考阶段与时间规划",
      "group": "exam",
-     "count": 1228
+     "count": 1250
     },
     {
      "key": "score",
      "name": "分数与分数线",
      "group": "exam",
-     "count": 827
+     "count": 877
     }
    ],
    "samples": [
@@ -1463,43 +1493,43 @@
   },
   {
    "host": "范老师",
-   "sessions": 18,
-   "usable": 3578,
+   "sessions": 20,
+   "usable": 3952,
    "groups": {
-    "school": 641,
-    "exam": 1067,
-    "other": 1870
+    "school": 712,
+    "exam": 1190,
+    "other": 2050
    },
    "topics": [
-    {
-     "key": "reexam",
-     "name": "复试与调剂",
-     "group": "other",
-     "count": 590
-    },
     {
      "key": "timeline",
      "name": "出分与时间节点",
      "group": "other",
-     "count": 572
+     "count": 616
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 615
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 513
+     "count": 564
     },
     {
      "key": "prep",
      "name": "考前准备与考场事项",
      "group": "other",
-     "count": 465
+     "count": 555
     },
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 458
+     "count": 517
     }
    ],
    "samples": [
@@ -1543,43 +1573,43 @@
   },
   {
    "host": "丁爽",
-   "sessions": 16,
-   "usable": 2895,
+   "sessions": 17,
+   "usable": 3033,
    "groups": {
-    "school": 1374,
-    "exam": 753,
-    "other": 768
+    "school": 1427,
+    "exam": 800,
+    "other": 806
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 1286
+     "count": 1331
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 457
+     "count": 476
     },
     {
      "key": "employment",
      "name": "就业前景与性价比",
      "group": "other",
-     "count": 280
+     "count": 283
     },
     {
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 241
+     "count": 262
     },
     {
      "key": "plan",
      "name": "备考阶段与时间规划",
      "group": "exam",
-     "count": 183
+     "count": 187
     }
    ],
    "samples": [
@@ -1623,51 +1653,69 @@
   },
   {
    "host": "关心老师",
-   "sessions": 5,
-   "usable": 1712,
+   "sessions": 10,
+   "usable": 2229,
    "groups": {
-    "school": 1120,
-    "exam": 310,
-    "other": 282
+    "school": 1400,
+    "exam": 410,
+    "other": 419
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 1110
+     "count": 1388
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 200
+     "count": 257
     },
     {
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 116
+     "count": 194
     },
     {
      "key": "timeline",
      "name": "出分与时间节点",
      "group": "other",
-     "count": 76
+     "count": 88
     },
     {
      "key": "plan",
      "name": "备考阶段与时间规划",
      "group": "exam",
-     "count": 66
+     "count": 86
     }
    ],
    "samples": [
+    {
+     "t": 78,
+     "text": "好担心复试 关老师有办法吗，我复试水的很，就不提前准备面试就不报你的复试班气死你",
+     "host": "关心老师",
+     "date": "2026-12-16"
+    },
     {
      "t": 3799,
      "text": "老公老公我是28考研 专升本道路与桥梁渡河工程专业 你的初试班能不能带我上复旦881老公",
      "host": "关心老师",
      "date": "2026-12-14"
+    },
+    {
+     "t": 231,
+     "text": "老师 你好 我是双非数学本科 28考研想跨考 有推荐的学校和专业吗",
+     "host": "关心老师",
+     "date": "2026-12-16"
+    },
+    {
+     "t": 291,
+     "text": "老师 你好 本科双非数学专业 28考研想跨考 有推荐的学校和专业吗",
+     "host": "关心老师",
+     "date": "2026-12-16"
     },
     {
      "t": 1570,
@@ -1680,66 +1728,48 @@
      "text": "老关我是28考研 专升本道路与桥梁渡河工程专业 你的初试班能不能带我上复旦881",
      "host": "关心老师",
      "date": "2026-12-14"
-    },
-    {
-     "t": 3626,
-     "text": "老公我是28考研 专升本道路与桥梁渡河工程专业 你的初试班能不能带我上复旦881",
-     "host": "关心老师",
-     "date": "2026-12-14"
-    },
-    {
-     "t": 6264,
-     "text": "去年这个时候开始关注关心老师 真快 ，大几百钻估分，千钻调剂",
-     "host": "关心老师",
-     "date": "2026-12-15"
-    },
-    {
-     "t": 3388,
-     "text": "老关我是28考研 专升本道路与桥梁渡河工程专业 能不能考复旦881",
-     "host": "关心老师",
-     "date": "2026-12-14"
     }
    ]
   },
   {
    "host": "张伟",
-   "sessions": 22,
-   "usable": 1050,
+   "sessions": 24,
+   "usable": 1183,
    "groups": {
-    "school": 603,
-    "exam": 263,
-    "other": 184
+    "school": 681,
+    "exam": 305,
+    "other": 197
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 381
-    },
-    {
-     "key": "quota",
-     "name": "招生计划与扩招缩招",
-     "group": "school",
-     "count": 222
+     "count": 446
     },
     {
      "key": "score",
      "name": "分数与分数线",
      "group": "exam",
-     "count": 214
+     "count": 246
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 235
     },
     {
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 128
+     "count": 138
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 36
+     "count": 43
     }
    ],
    "samples": [
@@ -1863,52 +1893,46 @@
   },
   {
    "host": "海洋老师",
-   "sessions": 4,
-   "usable": 265,
+   "sessions": 10,
+   "usable": 366,
    "groups": {
-    "school": 126,
-    "exam": 82,
-    "other": 57
+    "school": 162,
+    "exam": 126,
+    "other": 78
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 95
+     "count": 130
     },
     {
      "key": "score",
      "name": "分数与分数线",
      "group": "exam",
-     "count": 56
-    },
-    {
-     "key": "quota",
-     "name": "招生计划与扩招缩招",
-     "group": "school",
-     "count": 31
-    },
-    {
-     "key": "reexam",
-     "name": "复试与调剂",
-     "group": "other",
-     "count": 29
+     "count": 79
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 26
+     "count": 47
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 43
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 32
     }
    ],
    "samples": [
-    {
-     "t": 582,
-     "text": "老师北信科仪器学院新一代电子信息技术专业今年报考人数增加了吗，这个专业扩招吗？需要多少分能上岸？",
-     "host": "海洋老师",
-     "date": "2026-12-16"
-    },
     {
      "t": 964,
      "text": "老师，广州大学085411专硕多少分稳？（数学信息科学学院）",
@@ -1916,10 +1940,10 @@
      "date": "2026-12-15"
     },
     {
-     "t": 499,
-     "text": "老师北航本部085601多少分能稳，今年能扩招吗？",
+     "t": 580,
+     "text": "我们报的是北京交通大学通信工程卓工学院首次招生没有分数线怎么预估？",
      "host": "海洋老师",
-     "date": "2026-12-16"
+     "date": "2026-12-17"
     },
     {
      "t": 696,
@@ -1928,14 +1952,20 @@
      "date": "2026-12-15"
     },
     {
-     "t": 4162,
-     "text": "老师天师大马理论今年会扩招吗？",
+     "t": 1167,
+     "text": "考六级英语分数出来了吗？我没听孩子说出来了啊",
      "host": "海洋老师",
      "date": "2026-12-15"
     },
     {
-     "t": 299,
-     "text": "老师985，211也扩招了吗",
+     "t": 596,
+     "text": "人大050300，单科最底分数线各多少",
+     "host": "海洋老师",
+     "date": "2026-12-16"
+    },
+    {
+     "t": 1825,
+     "text": "老师农学类带数学吗",
      "host": "海洋老师",
      "date": "2026-12-16"
     }
@@ -1943,31 +1973,31 @@
   },
   {
    "host": "方老师",
-   "sessions": 3,
-   "usable": 148,
+   "sessions": 5,
+   "usable": 193,
    "groups": {
-    "school": 49,
-    "exam": 62,
-    "other": 37
+    "school": 65,
+    "exam": 87,
+    "other": 41
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 45
+     "count": 61
     },
     {
      "key": "score",
      "name": "分数与分数线",
      "group": "exam",
-     "count": 34
+     "count": 52
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 26
+     "count": 33
     },
     {
      "key": "reexam",
@@ -1979,7 +2009,7 @@
      "key": "prep",
      "name": "考前准备与考场事项",
      "group": "other",
-     "count": 9
+     "count": 11
     }
    ],
    "samples": [
@@ -2023,43 +2053,43 @@
   },
   {
    "host": "新东方考研说",
-   "sessions": 2,
-   "usable": 121,
+   "sessions": 4,
+   "usable": 149,
    "groups": {
-    "school": 31,
-    "exam": 23,
-    "other": 67
+    "school": 32,
+    "exam": 42,
+    "other": 75
    },
    "topics": [
     {
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 46
+     "count": 50
     },
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 29
+     "count": 30
     },
     {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 12
+     "count": 26
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 10
     },
     {
      "key": "employment",
      "name": "就业前景与性价比",
      "group": "other",
-     "count": 6
-    },
-    {
-     "key": "plan",
-     "name": "备考阶段与时间规划",
-     "group": "exam",
-     "count": 6
+     "count": 7
     }
    ],
    "samples": [
@@ -34441,6 +34471,837 @@
    ]
   },
   {
+   "id": "关心老师|2026-12-16|17",
+   "host": "关心老师",
+   "date": "2026-12-16",
+   "hour": 17,
+   "title": "同事上传弹幕 · 【评论】关心老师讲考研 2026-12-16 17点",
+   "dir": "cloud#91",
+   "total": 852,
+   "usable": 139,
+   "groups": {
+    "school": 99,
+    "exam": 12,
+    "other": 28
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 98,
+     "samples": [
+      {
+       "t": 1061,
+       "text": "同学你觉得这个主播的身材适合做体育择校吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1149,
+       "text": "老关的身材好像对体育择校没有说服力呢",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1660,
+       "text": "老关二本院校计算机大数据推荐考研吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 10,
+     "samples": [
+      {
+       "t": 78,
+       "text": "好担心复试 关老师有办法吗，我复试水的很，就不提前准备面试就不报你的复试班气死你",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 826,
+       "text": "怎么老关这个滤镜让我梦回年初看调剂的时候，如今我也要上战场了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 686,
+       "text": "报你实名复试班能打折吗？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 6,
+     "samples": [
+      {
+       "t": 231,
+       "text": "老师 你好 我是双非数学本科 28考研想跨考 有推荐的学校和专业吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 291,
+       "text": "老师 你好 本科双非数学专业 28考研想跨考 有推荐的学校和专业吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 631,
+       "text": "老师 27背肖四北京政治大题能有21 22 分吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 5,
+     "samples": [
+      {
+       "t": 1565,
+       "text": "出分了找你还是兄弟吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 409,
+       "text": "老关什么时候也能做点免费的东西吗？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 707,
+       "text": "10月底见你的时候你可不长这样老关",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 4,
+     "samples": [
+      {
+       "t": 1592,
+       "text": "没有规划进未来",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1796,
+       "text": "送一个规划班",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 4,
+     "samples": [
+      {
+       "t": 1400,
+       "text": "直接去就业，还考什么",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1615,
+       "text": "兄弟选调上岸直接小美胜万全了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1623,
+       "text": "哥们考公回郑州当老关的大领导",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 1306,
+       "text": "搞择校对学历有门槛要求吗？没有的话，我也想跟老关抢生意",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 590,
+       "text": "老公我来了 今天穿了丝袜 你要求的",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 324,
+       "text": "收到，立马取消灯牌",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 633,
+       "text": "那是不是太原就没有线下了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1957,
+       "text": "进群有门槛吗老关",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1965,
+       "text": "27进群能速通吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 824,
+       "text": "当然是座位啊",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 2,
+     "samples": [
+      {
+       "t": 242,
+       "text": "山西大学人工智能预计多少分稳",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 649,
+       "text": "去年估分已上岸",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 1,
+     "samples": [
+      {
+       "t": 136,
+       "text": "今年浙江是不扩招了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 22,
+     "top": "school",
+     "topN": 12
+    },
+    {
+     "start": 600,
+     "count": 59,
+     "top": "school",
+     "topN": 42
+    },
+    {
+     "start": 1200,
+     "count": 46,
+     "top": "school",
+     "topN": 34
+    },
+    {
+     "start": 1800,
+     "count": 12,
+     "top": "school",
+     "topN": 10
+    }
+   ]
+  },
+  {
+   "id": "海洋老师|2026-12-16|17",
+   "host": "海洋老师",
+   "date": "2026-12-16",
+   "hour": 17,
+   "title": "同事上传弹幕 · 【评论】海洋老师讲考研复试调剂-前川 2026-12-16 17点",
+   "dir": "cloud#97",
+   "total": 16,
+   "usable": 13,
+   "groups": {
+    "school": 6,
+    "exam": 7,
+    "other": 0
+   },
+   "topics": [
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 6,
+     "samples": [
+      {
+       "t": 381,
+       "text": "老师北京工业机械专硕多少分",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 100,
+       "text": "老师吉大计科学硕得多少分",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 377,
+       "text": "华东科技大学的能源与动力多少分稳",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 6,
+     "samples": [
+      {
+       "t": 436,
+       "text": "新进来的家长抓紧把孩子专业和院校打在评论区老师帮您分析了解最新情况",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 286,
+       "text": "大家可以抓紧把孩子专业和院校打在评论区老师帮您分析了解孩子情况",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 448,
+       "text": "河北师范大学物理专业，",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 211,
+       "text": "东北师范英语专业",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 13,
+     "top": "score",
+     "topN": 6
+    }
+   ]
+  },
+  {
+   "id": "关心老师|2026-12-16|18",
+   "host": "关心老师",
+   "date": "2026-12-16",
+   "hour": 18,
+   "title": "同事上传弹幕 · 【评论】关心老师讲考研 2026-12-16 18点",
+   "dir": "cloud#92",
+   "total": 624,
+   "usable": 160,
+   "groups": {
+    "school": 102,
+    "exam": 29,
+    "other": 29
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 102,
+     "samples": [
+      {
+       "t": 718,
+       "text": "老关冷到爆炸的专业能不能分析",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1775,
+       "text": "为什么不在自己学校考",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1791,
+       "text": "考研不是在学校里考吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 13,
+     "samples": [
+      {
+       "t": 527,
+       "text": "湖大政治就五十分怎么可能斩到兄弟",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1696,
+       "text": "模拟这么高为什么慌呢？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1424,
+       "text": "这人考研数学绝对最多90分",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 11,
+     "samples": [
+      {
+       "t": 1607,
+       "text": "这不圈一下复试？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 2011,
+       "text": "复试班多少米",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1080,
+       "text": "@乐邦 詹炫 我听中山人说是那个哥们嫌弃报低了，复试一言不发就是哭和犯病给他刷了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 9,
+     "samples": [
+      {
+       "t": 1905,
+       "text": "兄弟知道天大多少分吗？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 255,
+       "text": "这还不稳吗我滴妈",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1901,
+       "text": "兄弟老关要你说河北工业比太原理工分低",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 7,
+     "samples": [
+      {
+       "t": 1448,
+       "text": "不是哥们一战能写这么多？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 574,
+       "text": "老关有没有两天考研零基础速成办法",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1106,
+       "text": "9本暑假学都来得及 天赋太可怕了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 7,
+     "samples": [
+      {
+       "t": 1950,
+       "text": "考研住电竞酒店吗",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1761,
+       "text": "电竞酒店好好放松一下",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1765,
+       "text": "一说酒店你就问女朋友",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 6,
+     "samples": [
+      {
+       "t": 815,
+       "text": "你的学信网就是最好的科研经历",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 5,
+     "samples": [
+      {
+       "t": 1412,
+       "text": "乐邦老师什么时候开播",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 85,
+       "text": "有可信度吗，提前两年考？",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1297,
+       "text": "老关群什么时候把禁言关了",
+       "host": "关心老师",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 24,
+     "top": "school",
+     "topN": 12
+    },
+    {
+     "start": 600,
+     "count": 47,
+     "top": "school",
+     "topN": 30
+    },
+    {
+     "start": 1200,
+     "count": 38,
+     "top": "school",
+     "topN": 15
+    },
+    {
+     "start": 1800,
+     "count": 51,
+     "top": "school",
+     "topN": 45
+    }
+   ]
+  },
+  {
+   "id": "海洋老师|2026-12-16|18",
+   "host": "海洋老师",
+   "date": "2026-12-16",
+   "hour": 18,
+   "title": "同事上传弹幕 · 【评论】海洋老师讲考研复试调剂-前川 2026-12-16 18点",
+   "dir": "cloud#98",
+   "total": 120,
+   "usable": 68,
+   "groups": {
+    "school": 27,
+    "exam": 31,
+    "other": 10
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 26,
+     "samples": [
+      {
+       "t": 98,
+       "text": "没回答上的家长多打几遍专业和院校",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 189,
+       "text": "第一次进来的家长点上关注，在评论区打出孩子专业和院校老师帮您分析最新情况",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 174,
+       "text": "上海电大，电气工程，今年多少能上岸呢老师",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 16,
+     "samples": [
+      {
+       "t": 1825,
+       "text": "老师农学类带数学吗",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1787,
+       "text": "考数学分析和高等代数",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1171,
+       "text": "数学，专业课",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 15,
+     "samples": [
+      {
+       "t": 943,
+       "text": "河北师范大学物理专业多少分能上岸",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 846,
+       "text": "通信专业考本校大概多少分能上岸",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 1610,
+       "text": "老师，河南理工大学测绘专硕，本校考本校，考多少分能有学上",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 5,
+     "samples": [
+      {
+       "t": 139,
+       "text": "河北师范大学物理专业多少分′能进复试",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 271,
+       "text": "西北工业大学材料科学与工程多少复试",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 229,
+       "text": "河北师范大学物理专业多少分进复试",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 818,
+       "text": "第一次进来的家长左上角点上关注，考研最新政策最新消息海洋老师会第一时间通知大家",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 87,
+       "text": "大家一起动动发财的小手帮主播点点赞赞，点点免费的关注，有条件的亮个灯牌",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 1894,
+       "text": "老师，什么时候能回答我的问题",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 451,
+       "text": "2月份出成绩",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 1,
+     "samples": [
+      {
+       "t": 906,
+       "text": "考研沈阳药科大学多少分上线，招多少人",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "basics",
+     "name": "考研认知与难度判断",
+     "group": "other",
+     "count": 1,
+     "samples": []
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 40,
+     "top": "school",
+     "topN": 23
+    },
+    {
+     "start": 600,
+     "count": 10,
+     "top": "subject",
+     "topN": 5
+    },
+    {
+     "start": 1200,
+     "count": 14,
+     "top": "subject",
+     "topN": 10
+    },
+    {
+     "start": 1800,
+     "count": 4,
+     "top": "school",
+     "topN": 2
+    }
+   ]
+  },
+  {
    "id": "范老师|2026-12-16|18",
    "host": "范老师",
    "date": "2026-12-16",
@@ -35021,6 +35882,140 @@
      "start": 5400,
      "count": 1,
      "top": "school",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "新东方考研说|2026-12-16|19",
+   "host": "新东方考研说",
+   "date": "2026-12-16",
+   "hour": 19,
+   "title": "同事上传弹幕 · 【评论】新东方考研说 2026-12-16 19点",
+   "dir": "cloud#95",
+   "total": 29,
+   "usable": 8,
+   "groups": {
+    "school": 0,
+    "exam": 5,
+    "other": 3
+   },
+   "topics": [
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 5,
+     "samples": [
+      {
+       "t": 384,
+       "text": "老师，考完在哪估分？",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 458,
+       "text": "可以预约直播，考后当晚7点可以估分",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 667,
+       "text": "点头像预约直播，考完免费估分",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 683,
+       "text": "女儿大四会计，复试会有政治吗，怎么准备？",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 202,
+       "text": "孩子27考研，初试考完就得准备复试吗？",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 758,
+       "text": "儿子27届，没科研，面试会吃亏吗？",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 3,
+     "top": "score",
+     "topN": 2
+    },
+    {
+     "start": 600,
+     "count": 5,
+     "top": "score",
+     "topN": 3
+    }
+   ]
+  },
+  {
+   "id": "海洋老师|2026-12-16|19",
+   "host": "海洋老师",
+   "date": "2026-12-16",
+   "hour": 19,
+   "title": "同事上传弹幕 · 【评论】海洋老师讲考研复试调剂-前川 2026-12-16 19点",
+   "dir": "cloud#99",
+   "total": 12,
+   "usable": 5,
+   "groups": {
+    "school": 0,
+    "exam": 0,
+    "other": 5
+   },
+   "topics": [
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 5,
+     "samples": [
+      {
+       "t": 867,
+       "text": "导师又不能决定谁进面试 万一研招办老师不让他进调剂面试呢",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 76,
+       "text": "点关加入粉丝群，考研复试调剂路上海洋老师带你不踩坑，有问题都可以咨询",
+       "host": "海洋老师",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 4,
+     "top": "reexam",
+     "topN": 4
+    },
+    {
+     "start": 600,
+     "count": 1,
+     "top": "reexam",
      "topN": 1
     }
    ]
@@ -35700,6 +36695,133 @@
      "count": 24,
      "top": "subject",
      "topN": 8
+    }
+   ]
+  },
+  {
+   "id": "新东方考研说|2026-12-16|20",
+   "host": "新东方考研说",
+   "date": "2026-12-16",
+   "hour": 20,
+   "title": "同事上传弹幕 · 【评论】新东方考研说 2026-12-16 20点",
+   "dir": "cloud#96",
+   "total": 45,
+   "usable": 20,
+   "groups": {
+    "school": 1,
+    "exam": 14,
+    "other": 5
+   },
+   "topics": [
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 14,
+     "samples": [
+      {
+       "t": 1160,
+       "text": "2829届进群领考研近20真题",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 9,
+       "text": "那放假没几天就出分了",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      },
+      {
+       "t": 185,
+       "text": "今年不就是年内出分吗",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 115,
+       "text": "新东方的复试培训是线上还是线下？",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 168,
+       "text": "我去线下xdf考研k程可以见到周游老师吗",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 237,
+       "text": "老师本科电子信息工程考研推荐考0854什么专业 我准备新一代电子信息技术但是就业怎么样",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 1,
+     "samples": [
+      {
+       "t": 419,
+       "text": "老师您好，考双非医科大学口腔医学专硕需不需要科研，文章？",
+       "host": "新东方考研说",
+       "date": "2026-12-16"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 6,
+     "top": "timeline",
+     "topN": 2
+    },
+    {
+     "start": 600,
+     "count": 1,
+     "top": "subject",
+     "topN": 1
+    },
+    {
+     "start": 1200,
+     "count": 13,
+     "top": "subject",
+     "topN": 13
     }
    ]
   },
@@ -36386,20 +37508,26 @@
    "hour": 7,
    "title": "扩招了！27考研江苏院校复试调剂新变化？",
    "dir": "张伟老师讲升学_3157399450694667_扩招了！27考研江苏院校复试调剂新变化？_2026_12_17_07",
-   "total": 119,
-   "usable": 51,
+   "total": 173,
+   "usable": 67,
    "groups": {
-    "school": 33,
-    "exam": 2,
-    "other": 16
+    "school": 40,
+    "exam": 5,
+    "other": 22
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 22,
+     "count": 27,
      "samples": [
+      {
+       "t": 5602,
+       "text": "南京的孩子，报的北京的院校，可以跟张老师团队学吗",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
       {
        "t": 1861,
        "text": "张老师，东南 生物医学工程扩了吗",
@@ -36407,14 +37535,8 @@
        "date": "2026-12-17"
       },
       {
-       "t": 2990,
-       "text": "南航航天院机械会扩吗",
-       "host": "张伟",
-       "date": "2026-12-17"
-      },
-      {
-       "t": 416,
-       "text": "上海理工机械专硕呢",
+       "t": 5394,
+       "text": "老师，苏大计算机学硕会看重学历吗",
        "host": "张伟",
        "date": "2026-12-17"
       }
@@ -36424,7 +37546,7 @@
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 12,
+     "count": 16,
      "samples": [
       {
        "t": 4241,
@@ -36450,7 +37572,7 @@
      "key": "quota",
      "name": "招生计划与扩招缩招",
      "group": "school",
-     "count": 11,
+     "count": 13,
      "samples": [
       {
        "t": 177,
@@ -36476,7 +37598,7 @@
      "key": "score",
      "name": "分数与分数线",
      "group": "exam",
-     "count": 2,
+     "count": 3,
      "samples": [
       {
        "t": 4127,
@@ -36489,6 +37611,12 @@
        "text": "苏州大学纺织工程学硕大概要多少分",
        "host": "张伟",
        "date": "2026-12-17"
+      },
+      {
+       "t": 6599,
+       "text": "那国家线也出吗",
+       "host": "张伟",
+       "date": "2026-12-17"
       }
      ]
     },
@@ -36496,11 +37624,17 @@
      "key": "course",
      "name": "课程资料与报班",
      "group": "other",
-     "count": 2,
+     "count": 3,
      "samples": [
       {
        "t": 4918,
        "text": "张老师团队培训是线上结合线下吗，线下集训几天，在哪里",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5022,
+       "text": "1.3号孩子跟学，是线上吗",
        "host": "张伟",
        "date": "2026-12-17"
       },
@@ -36539,6 +37673,41 @@
        "date": "2026-12-17"
       }
      ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 6018,
+       "text": "@莎*** 包含的，公开平台有些会限制，咱们可以加入粉丝群截图加一下老师",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 6600,
+       "text": "是的，资源加上孩子实力等于大概率稳上岸",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 1,
+     "samples": []
     }
    ],
    "windows": [
@@ -36592,9 +37761,27 @@
     },
     {
      "start": 4800,
-     "count": 2,
+     "count": 7,
      "top": "course",
-     "topN": 2
+     "topN": 3
+    },
+    {
+     "start": 5400,
+     "count": 4,
+     "top": "school",
+     "topN": 3
+    },
+    {
+     "start": 6000,
+     "count": 4,
+     "top": "policy",
+     "topN": 1
+    },
+    {
+     "start": 6600,
+     "count": 3,
+     "top": "subject",
+     "topN": 1
     }
    ]
   },
@@ -36605,19 +37792,19 @@
    "hour": 7,
    "title": "27考研考前一周三大注意事项",
    "dir": "焦老师考研_4266532909880640_27考研考前一周三大注意事项_2026_12_17_07",
-   "total": 504,
-   "usable": 147,
+   "total": 610,
+   "usable": 184,
    "groups": {
-    "school": 47,
-    "exam": 63,
-    "other": 37
+    "school": 61,
+    "exam": 71,
+    "other": 52
    },
    "topics": [
     {
      "key": "school",
      "name": "院校与专业选择",
      "group": "school",
-     "count": 43,
+     "count": 52,
      "samples": [
       {
        "t": 3014,
@@ -36640,10 +37827,36 @@
      ]
     },
     {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 29,
+     "samples": [
+      {
+       "t": 6397,
+       "text": "不知道分数，怎么联系老师？",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5601,
+       "text": "分数出来会看到排名吗？",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2676,
+       "text": "郑大英语多少分能上岸",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
      "key": "subject",
      "name": "科目内容与备考",
      "group": "exam",
-     "count": 28,
+     "count": 29,
      "samples": [
       {
        "t": 2736,
@@ -36666,36 +37879,10 @@
      ]
     },
     {
-     "key": "score",
-     "name": "分数与分数线",
-     "group": "exam",
-     "count": 27,
-     "samples": [
-      {
-       "t": 2676,
-       "text": "郑大英语多少分能上岸",
-       "host": "焦老师",
-       "date": "2026-12-17"
-      },
-      {
-       "t": 2527,
-       "text": "杭电查了，去年是285分，今年要达到多少分才能上岸啊？",
-       "host": "焦老师",
-       "date": "2026-12-17"
-      },
-      {
-       "t": 4794,
-       "text": "老师你见过自命题考满分的吗？",
-       "host": "焦老师",
-       "date": "2026-12-17"
-      }
-     ]
-    },
-    {
      "key": "prep",
      "name": "考前准备与考场事项",
      "group": "other",
-     "count": 22,
+     "count": 23,
      "samples": [
       {
        "t": 1711,
@@ -36718,36 +37905,10 @@
      ]
     },
     {
-     "key": "timeline",
-     "name": "出分与时间节点",
-     "group": "other",
-     "count": 9,
-     "samples": [
-      {
-       "t": 5178,
-       "text": "那我家孩子在本校考研 提前多少时间 可以 他说住宿到考点五分钟就可以啦",
-       "host": "焦老师",
-       "date": "2026-12-17"
-      },
-      {
-       "t": 2182,
-       "text": "河南考云南大学准考证话.需要签承诺书吗？二战考",
-       "host": "焦老师",
-       "date": "2026-12-17"
-      },
-      {
-       "t": 3090,
-       "text": "老师，要不要提前去看考场",
-       "host": "焦老师",
-       "date": "2026-12-17"
-      }
-     ]
-    },
-    {
      "key": "plan",
      "name": "备考阶段与时间规划",
      "group": "exam",
-     "count": 8,
+     "count": 13,
      "samples": [
       {
        "t": 5019,
@@ -36764,26 +37925,26 @@
      ]
     },
     {
-     "key": "quota",
-     "name": "招生计划与扩招缩招",
-     "group": "school",
-     "count": 4,
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 12,
      "samples": [
       {
-       "t": 721,
-       "text": "临床医学扩招吗老师",
+       "t": 6686,
+       "text": "没有出分数，报考那个学校的老师会理你吗？",
        "host": "焦老师",
        "date": "2026-12-17"
       },
       {
-       "t": 3741,
-       "text": "法学学硕今年哪些学校扩招",
+       "t": 5178,
+       "text": "那我家孩子在本校考研 提前多少时间 可以 他说住宿到考点五分钟就可以啦",
        "host": "焦老师",
        "date": "2026-12-17"
       },
       {
-       "t": 611,
-       "text": "教育学扩招呗",
+       "t": 2182,
+       "text": "河南考云南大学准考证话.需要签承诺书吗？二战考",
        "host": "焦老师",
        "date": "2026-12-17"
       }
@@ -36793,7 +37954,7 @@
      "key": "reexam",
      "name": "复试与调剂",
      "group": "other",
-     "count": 3,
+     "count": 11,
      "samples": [
       {
        "t": 2046,
@@ -36802,14 +37963,66 @@
        "date": "2026-12-17"
       },
       {
-       "t": 94,
-       "text": "与导师联系不用163邮箱，用Q Q邮箱是不是也可以，",
+       "t": 6716,
+       "text": "老师，报考院校的导师邮箱地址从什么渠道获知呢？",
        "host": "焦老师",
        "date": "2026-12-17"
       },
       {
-       "t": 1820,
-       "text": "@桃*** 恭喜🎉导师满意吗",
+       "t": 6775,
+       "text": "焦老师考什么专业就选这个专业的导师吗",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 9,
+     "samples": [
+      {
+       "t": 6002,
+       "text": "焦老师，光电专业扩招不？",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 6176,
+       "text": "老师中北大学兵器扩招吗",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 721,
+       "text": "临床医学扩招吗老师",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 6862,
+       "text": "怎样做包装？请焦老师以课程设计为例讲一讲。",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5821,
+       "text": "加群了，也加微了，消四模板从哪里领？老师",
+       "host": "焦老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 525,
+       "text": "@思*** 发多少钱红包？",
        "host": "焦老师",
        "date": "2026-12-17"
       }
@@ -36836,14 +38049,14 @@
      ]
     },
     {
-     "key": "course",
-     "name": "课程资料与报班",
+     "key": "employment",
+     "name": "就业前景与性价比",
      "group": "other",
      "count": 1,
      "samples": [
       {
-       "t": 525,
-       "text": "@思*** 发多少钱红包？",
+       "t": 6062,
+       "text": "我儿去年考上川大机械，现在又焦虑就业",
        "host": "焦老师",
        "date": "2026-12-17"
       }
@@ -36904,6 +38117,2820 @@
      "count": 13,
      "top": "prep",
      "topN": 5
+    },
+    {
+     "start": 5400,
+     "count": 8,
+     "top": "school",
+     "topN": 5
+    },
+    {
+     "start": 6000,
+     "count": 15,
+     "top": "quota",
+     "topN": 5
+    },
+    {
+     "start": 6600,
+     "count": 14,
+     "top": "reexam",
+     "topN": 6
+    }
+   ]
+  },
+  {
+   "id": "关心老师|2026-12-17|9",
+   "host": "关心老师",
+   "date": "2026-12-17",
+   "hour": 9,
+   "title": "同事上传弹幕 · 【评论】关心老师讲考研 2026-12-17 09点",
+   "dir": "cloud#93",
+   "total": 216,
+   "usable": 19,
+   "groups": {
+    "school": 4,
+    "exam": 8,
+    "other": 7
+   },
+   "topics": [
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 5,
+     "samples": [
+      {
+       "t": 589,
+       "text": "20号晚上的估分盛宴几点开始",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 702,
+       "text": "老关，考完第一天就开始估分吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 501,
+       "text": "老公。考完第一晚就估分吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 4,
+     "samples": [
+      {
+       "t": 278,
+       "text": "你在河南干嘛，去河南理工找舞蹈生了吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 719,
+       "text": "你后悔没选苏州了吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 254,
+       "text": "又怀念苏州了",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 294,
+       "text": "老关，数学竞赛进决赛了，27考研，简历能写吗？好使吗？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 241,
+       "text": "27考研今年进数学竞赛决赛了，简历能写吗？好使吗？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 264,
+       "text": "劳关，去太原，你能请我喝水吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 249,
+       "text": "考研一般啥时候去酒店今天还是明天",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 2,
+     "samples": [
+      {
+       "t": 550,
+       "text": "多亏了老关的规划课 让我专升本圆梦民办",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 550,
+       "text": "阻尼比大二下看的你",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 806,
+       "text": "老公我来了 今天穿了那丝袜 你要求的",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 195,
+       "text": "什么时候超越突然的陀螺",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 235,
+       "text": "开个牢关肖四讲解",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 15,
+     "top": "score",
+     "topN": 4
+    },
+    {
+     "start": 600,
+     "count": 4,
+     "top": "policy",
+     "topN": 2
+    }
+   ]
+  },
+  {
+   "id": "海洋老师|2026-12-17|9",
+   "host": "海洋老师",
+   "date": "2026-12-17",
+   "hour": 9,
+   "title": "同事上传弹幕 · 【评论】海洋老师讲考研复试调剂-前川 2026-12-17 09点",
+   "dir": "cloud#100",
+   "total": 1,
+   "usable": 1,
+   "groups": {
+    "school": 1,
+    "exam": 0,
+    "other": 0
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 1,
+     "samples": [
+      {
+       "t": 200,
+       "text": "海洋老师早上好",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 1,
+     "top": "school",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "关心老师|2026-12-17|10",
+   "host": "关心老师",
+   "date": "2026-12-17",
+   "hour": 10,
+   "title": "同事上传弹幕 · 【评论】关心老师讲考研 2026-12-17 10点",
+   "dir": "cloud#94",
+   "total": 265,
+   "usable": 67,
+   "groups": {
+    "school": 13,
+    "exam": 25,
+    "other": 29
+   },
+   "topics": [
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 27,
+     "samples": [
+      {
+       "t": 1613,
+       "text": "少爷 我买了你家的番茄酱 复试能帮我一把吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1053,
+       "text": "同学你主页这么多国奖进复试稳了",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1092,
+       "text": "这孩子复试没啥问题",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 19,
+     "samples": [
+      {
+       "t": 1176,
+       "text": "老关昨晚大牙抄材料怎么有弹幕说政治师从李关心的？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 239,
+       "text": "这数学才100？？？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 891,
+       "text": "政治这么好",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 13,
+     "samples": [
+      {
+       "t": 467,
+       "text": "在本校考应该就不用这么早去吧",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1534,
+       "text": "首经贸都敢报复旦吗？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 921,
+       "text": "改成什么发动机学院",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 6,
+     "samples": [
+      {
+       "t": 1113,
+       "text": "那时候考研应该分数最高",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 329,
+       "text": "没考先估分，不过先给自己信心没问题兄弟",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 325,
+       "text": "再坚持两天别着急估分",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 482,
+       "text": "最保险的就是待在学校别回酒店",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 912,
+       "text": "动能学院不是取消了吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 9,
+     "top": "score",
+     "topN": 3
+    },
+    {
+     "start": 600,
+     "count": 23,
+     "top": "subject",
+     "topN": 8
+    },
+    {
+     "start": 1200,
+     "count": 35,
+     "top": "reexam",
+     "topN": 20
+    }
+   ]
+  },
+  {
+   "id": "海洋老师|2026-12-17|10",
+   "host": "海洋老师",
+   "date": "2026-12-17",
+   "hour": 10,
+   "title": "同事上传弹幕 · 【评论】海洋老师讲考研复试调剂-前川 2026-12-17 10点",
+   "dir": "cloud#101",
+   "total": 42,
+   "usable": 12,
+   "groups": {
+    "school": 2,
+    "exam": 5,
+    "other": 5
+   },
+   "topics": [
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 3,
+     "samples": [
+      {
+       "t": 303,
+       "text": "英语、数学难的话容易拉开分",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 906,
+       "text": "🏆🏆🏆粉丝群里给家长们准备了很多考研就业规划资料，",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 728,
+       "text": "都记在笔记本上了",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 1355,
+       "text": "是在报考院校本校调剂吗",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1448,
+       "text": "学校调剂，专业不会调剂了吧",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1601,
+       "text": "换了专业用不用再考试和复试",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 324,
+       "text": "大家一起动动发财的小手帮主播点点赞赞，点点免费的关注，有条件的亮个灯牌",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 2,
+     "samples": [
+      {
+       "t": 580,
+       "text": "我们报的是北京交通大学通信工程卓工学院首次招生没有分数线怎么预估？",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 628,
+       "text": "南京理工兵器类弹药本校考本校多少分",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 2,
+     "samples": [
+      {
+       "t": 1512,
+       "text": "那换了专业，能过去吗",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1670,
+       "text": "换了专业都没学过，那能考上去",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 3,
+     "top": "subject",
+     "topN": 1
+    },
+    {
+     "start": 600,
+     "count": 3,
+     "top": "subject",
+     "topN": 2
+    },
+    {
+     "start": 1200,
+     "count": 6,
+     "top": "reexam",
+     "topN": 3
+    }
+   ]
+  },
+  {
+   "id": "关心老师|2026-12-17|11",
+   "host": "关心老师",
+   "date": "2026-12-17",
+   "hour": 11,
+   "title": "同事上传弹幕 · 【评论】关心老师讲考研 2026-12-17 11点",
+   "dir": "cloud#104",
+   "total": 642,
+   "usable": 132,
+   "groups": {
+    "school": 62,
+    "exam": 26,
+    "other": 44
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 61,
+     "samples": [
+      {
+       "t": 1809,
+       "text": "啥学校算名校？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1072,
+       "text": "你家有几个985研究生 还就是个研究生",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1866,
+       "text": "感谢老关当时给我择校我没考上，然后今年参加省考一次考上省直岗了",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 28,
+     "samples": [
+      {
+       "t": 1559,
+       "text": "没竞赛科研比赛 对复试影响会很大吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 185,
+       "text": "这就是顶级复试班教的东西吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1188,
+       "text": "同学你觉得复试班有必要报吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 18,
+     "samples": [
+      {
+       "t": 1187,
+       "text": "西农这专业不是考数学农吗？",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1820,
+       "text": "数学是ep吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 988,
+       "text": "不做肖8肖4做真题是什么理解",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 12,
+     "samples": [
+      {
+       "t": 1793,
+       "text": "学校有课程怎么了线下班",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1268,
+       "text": "30w梭哈老关课程有说法吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1741,
+       "text": "郑州线下班不就是报你的班么",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 7,
+     "samples": [
+      {
+       "t": 1318,
+       "text": "规划班会贬值吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 838,
+       "text": "这不那个规划师的学校",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2056,
+       "text": "我也是，一战报的有点高，二战真不敢了",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 1,
+     "samples": []
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 1,
+     "samples": [
+      {
+       "t": 688,
+       "text": "老师我报的人工智能不是控制",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 729,
+       "text": "还没有考就能知道考多少吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 1499,
+       "text": "先报个规划课，我知道一个老师的规划课很有性价比",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "basics",
+     "name": "考研认知与难度判断",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 1567,
+       "text": "赶快工作吧，出来多大啦都，有必要吗",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 1920,
+       "text": "今天买几个座位",
+       "host": "关心老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 39,
+     "top": "school",
+     "topN": 29
+    },
+    {
+     "start": 600,
+     "count": 30,
+     "top": "reexam",
+     "topN": 12
+    },
+    {
+     "start": 1200,
+     "count": 46,
+     "top": "school",
+     "topN": 15
+    },
+    {
+     "start": 1800,
+     "count": 17,
+     "top": "subject",
+     "topN": 7
+    }
+   ]
+  },
+  {
+   "id": "海洋老师|2026-12-17|11",
+   "host": "海洋老师",
+   "date": "2026-12-17",
+   "hour": 11,
+   "title": "同事上传弹幕 · 【评论】海洋老师讲考研复试调剂-前川 2026-12-17 11点",
+   "dir": "cloud#102",
+   "total": 4,
+   "usable": 2,
+   "groups": {
+    "school": 0,
+    "exam": 1,
+    "other": 1
+   },
+   "topics": [
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 87,
+       "text": "老师，一志愿南帅大，现代文，调剂选哪层次学校好",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 307,
+       "text": "北京科技大学对四六级有要求吗",
+       "host": "海洋老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 2,
+     "top": "reexam",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "方老师|2026-12-17|12",
+   "host": "方老师",
+   "date": "2026-12-17",
+   "hour": 12,
+   "title": "同事上传弹幕 · 【评论】方老师讲考研-有舟教育 2026-12-17 12点",
+   "dir": "cloud#106",
+   "total": 82,
+   "usable": 44,
+   "groups": {
+    "school": 16,
+    "exam": 24,
+    "other": 4
+   },
+   "topics": [
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 17,
+     "samples": [
+      {
+       "t": 360,
+       "text": "老师，南开大学的071000多少分?保护一志愿吗？",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 642,
+       "text": "老师：西北农林科技大学085404要考多少分比较稳",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 454,
+       "text": "上海大学材料专业多少分",
+       "host": "方老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 16,
+     "samples": [
+      {
+       "t": 658,
+       "text": "南方是湿冷，北方是干冷，我就感觉湖北0℃和山西零下十几度体感差不多",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 997,
+       "text": "河北工业大学人工智能专硕今年分会高吗老师",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 805,
+       "text": "安徽大学今年感觉怎么样老师",
+       "host": "方老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 7,
+     "samples": [
+      {
+       "t": 1095,
+       "text": "目前大三无六级，一篇Ei源刊，5-6国奖，10余省奖，二软著一篇会议本科计算机准备跨考新一代电子信息",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 132,
+       "text": "考考点主要看什么",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 216,
+       "text": "今天数学专业课，明天梭哈政治英语",
+       "host": "方老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 216,
+       "text": "考试真有时间上厕所吗",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 727,
+       "text": "我都进考场刚考过了哈哈哈",
+       "host": "方老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 1059,
+       "text": "还有诚信考点承诺书，自己打印吗？",
+       "host": "方老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1111,
+       "text": "在哪里打印",
+       "host": "方老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 25,
+     "top": "score",
+     "topN": 10
+    },
+    {
+     "start": 600,
+     "count": 19,
+     "top": "score",
+     "topN": 7
+    }
+   ]
+  },
+  {
+   "id": "方老师|2026-12-17|13",
+   "host": "方老师",
+   "date": "2026-12-17",
+   "hour": 13,
+   "title": "同事上传弹幕 · 【评论】方老师讲考研-有舟教育 2026-12-17 13点",
+   "dir": "cloud#108",
+   "total": 3,
+   "usable": 1,
+   "groups": {
+    "school": 0,
+    "exam": 1,
+    "other": 0
+   },
+   "topics": [
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 56,
+       "text": "安徽大学自动化多少分",
+       "host": "方老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 1,
+     "top": "score",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "范老师|2026-12-17|18",
+   "host": "范老师",
+   "date": "2026-12-17",
+   "hour": 18,
+   "title": "考研出分时间提前，距考研2天",
+   "dir": "考研范老师_2541708484018815_考研出分时间提前，距考研2天_2026_12_17_18",
+   "total": 1271,
+   "usable": 210,
+   "groups": {
+    "school": 40,
+    "exam": 68,
+    "other": 102
+   },
+   "topics": [
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 68,
+     "samples": [
+      {
+       "t": 960,
+       "text": "范老师我路痴咋办，从学校门口不知道咋走进考场咋整？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1475,
+       "text": "7点50到学校门口，行吗？酒店自助餐7点才开始",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1462,
+       "text": "下午去学校了解了，不让看考场，有这回事吗？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 40,
+     "samples": [
+      {
+       "t": 1359,
+       "text": "党史党建学专业需要带美工刀和固体胶吗？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 748,
+       "text": "是考那个学校就要去那个学校考吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5207,
+       "text": "真的假的老师，我在中石油华东南教楼考试，能看到你吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 33,
+     "samples": [
+      {
+       "t": 5519,
+       "text": "估分资料现在能给孩子看吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5568,
+       "text": "有机会讲讲怎么估分",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 3698,
+       "text": "现在能估分吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 22,
+     "samples": [
+      {
+       "t": 4774,
+       "text": "管综和英语2用不上吧？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 3727,
+       "text": "专业课统考有答案吗？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 418,
+       "text": "没背肖四呢",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 22,
+     "samples": [
+      {
+       "t": 718,
+       "text": "我今天问了他一句，文具袋里边的东西都准备好了吗，身份证准考证，其他的没咋说",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2367,
+       "text": "老师，准考证没写在几号楼，就写了各科在多少号场",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 625,
+       "text": "范老师，什么时候发一下你昨天晚上念的那段话",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 13,
+     "samples": [
+      {
+       "t": 1235,
+       "text": "裸考来得及吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2533,
+       "text": "借老师吉言，一战成硕",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 368,
+       "text": "@滨*** 高考也可以二战，问题不大",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 6,
+     "samples": [
+      {
+       "t": 5422,
+       "text": "文具袋高考和考研是一样要求吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4815,
+       "text": "签字笔有要求吗，0.5的吧",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 3044,
+       "text": "往届的要带户口本吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 5143,
+       "text": "范老师你好，大约预测一下，复试大约2月多少号",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2659,
+       "text": "初试好比奥运会的预赛，复试好比奥运会的决赛",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 3914,
+       "text": "老师你多拉几个家长进群看看",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "basics",
+     "name": "考研认知与难度判断",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 640,
+       "text": "明天有必要给孩子打个电话吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 5529,
+       "text": "真的三十岁后也可以参加考研考公的啊哈哈😃准数不",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 13,
+     "top": "school",
+     "topN": 4
+    },
+    {
+     "start": 600,
+     "count": 18,
+     "top": "prep",
+     "topN": 6
+    },
+    {
+     "start": 1200,
+     "count": 18,
+     "top": "prep",
+     "topN": 11
+    },
+    {
+     "start": 1800,
+     "count": 22,
+     "top": "prep",
+     "topN": 11
+    },
+    {
+     "start": 2400,
+     "count": 35,
+     "top": "prep",
+     "topN": 12
+    },
+    {
+     "start": 3000,
+     "count": 27,
+     "top": "school",
+     "topN": 10
+    },
+    {
+     "start": 3600,
+     "count": 29,
+     "top": "score",
+     "topN": 19
+    },
+    {
+     "start": 4200,
+     "count": 15,
+     "top": "timeline",
+     "topN": 5
+    },
+    {
+     "start": 4800,
+     "count": 23,
+     "top": "prep",
+     "topN": 12
+    },
+    {
+     "start": 5400,
+     "count": 10,
+     "top": "prep",
+     "topN": 4
+    }
+   ]
+  },
+  {
+   "id": "张伟|2026-12-17|19",
+   "host": "张伟",
+   "date": "2026-12-17",
+   "hour": 19,
+   "title": "扩招了！27考研江苏院校复试调剂新变化？",
+   "dir": "张伟老师讲升学_3157399450694667_扩招了！27考研江苏院校复试调剂新变化？_2026_12_17_19",
+   "total": 138,
+   "usable": 72,
+   "groups": {
+    "school": 49,
+    "exam": 18,
+    "other": 5
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 40,
+     "samples": [
+      {
+       "t": 896,
+       "text": "老师，我是江苏淮安人，我小孩是江苏科技大学，现在报的是长安大学车辆工程，到时候怎么找你？",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 609,
+       "text": "红色名字的学校是什么意思呀",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2190,
+       "text": "老师 南京理工国际商务今年怎么样",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 11,
+     "samples": [
+      {
+       "t": 583,
+       "text": "老师今年mba分数线大概多少呀",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 865,
+       "text": "南农法律非法学专业多少分录取",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5461,
+       "text": "老师兰州大学会计专硕全日制大概多少分稳妥",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 9,
+     "samples": [
+      {
+       "t": 780,
+       "text": "老师你好，南农法律非法学专业今年招多少人？",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1335,
+       "text": "老师，南农法律非法学专业今年招多少人？",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1938,
+       "text": "老师，车辆工程，学硕，江苏大学，扩招吗",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 6,
+     "samples": [
+      {
+       "t": 1453,
+       "text": "江苏师范大学学科英语多少",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 779,
+       "text": "老师通大人工智能22408",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 648,
+       "text": "通大人工智能22408",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 5,
+     "samples": [
+      {
+       "t": 5768,
+       "text": "老师矿大光电信息工程085408多少分能稳点进复试",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 909,
+       "text": "东南085403今年复试分设计和器件今年设计能扩招吗",
+       "host": "张伟",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2858,
+       "text": "苏大的高分复试占比是多少多少分能进？",
+       "host": "张伟",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 1,
+     "samples": []
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 8,
+     "top": "school",
+     "topN": 5
+    },
+    {
+     "start": 600,
+     "count": 16,
+     "top": "school",
+     "topN": 9
+    },
+    {
+     "start": 1200,
+     "count": 9,
+     "top": "school",
+     "topN": 6
+    },
+    {
+     "start": 1800,
+     "count": 12,
+     "top": "quota",
+     "topN": 4
+    },
+    {
+     "start": 2400,
+     "count": 8,
+     "top": "school",
+     "topN": 5
+    },
+    {
+     "start": 3000,
+     "count": 5,
+     "top": "school",
+     "topN": 4
+    },
+    {
+     "start": 3600,
+     "count": 3,
+     "top": "school",
+     "topN": 1
+    },
+    {
+     "start": 4200,
+     "count": 1,
+     "top": "reexam",
+     "topN": 1
+    },
+    {
+     "start": 4800,
+     "count": 2,
+     "top": "school",
+     "topN": 2
+    },
+    {
+     "start": 5400,
+     "count": 5,
+     "top": "school",
+     "topN": 3
+    },
+    {
+     "start": 6000,
+     "count": 3,
+     "top": "score",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "丁爽|2026-12-17|21",
+   "host": "丁爽",
+   "date": "2026-12-17",
+   "hour": 21,
+   "title": "考研倒计时2天，初试有哪些注意事项",
+   "dir": "丁爽讲考研规划(岸途达)_575784680690669_考研倒计时2天，初试有哪些注意事项_2026_12_17_21",
+   "total": 510,
+   "usable": 138,
+   "groups": {
+    "school": 53,
+    "exam": 47,
+    "other": 38
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 45,
+     "samples": [
+      {
+       "t": 5918,
+       "text": "老师，请问本科不是卓越工程师学院的，考研的时候可以报考其他好学校的卓越工程师学院的研究生吗？",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 868,
+       "text": "老师您好，计算机专业可以跨考电子信息吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 331,
+       "text": "计算机考研择校是优先一线城市双非，还是二线双一流？",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 24,
+     "samples": [
+      {
+       "t": 658,
+       "text": "宁夏大学数学与应用数学师范类的专硕，大概多少分",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 141,
+       "text": "贵州师大法学专业多少分才稳",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 311,
+       "text": "老师，太原理工大学的生物与医药专硕要多少分比较稳呀",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 21,
+     "samples": [
+      {
+       "t": 4721,
+       "text": "老师到时候可以不估分全力备战复试吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 605,
+       "text": "本科电气挂过科，考研复试影响国网就业政审吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 6286,
+       "text": "不是要先考过初试才面临复试吗？",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 19,
+     "samples": [
+      {
+       "t": 598,
+       "text": "民办工管，过四级，有挂科跨考机械有推荐吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1664,
+       "text": "20号考自命题会跟第一天不同教室吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 77,
+       "text": "北师大 学科英语",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 8,
+     "samples": [
+      {
+       "t": 5204,
+       "text": "老师老师，28还会有扩招趋势吗我的目标是双非，但是是专业的头部学校",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4912,
+       "text": "老师，那28考研的，考双非但是是专业头部的学校有机会扩招吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5639,
+       "text": "老师老师，我想问问28还会有扩招趋势吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 8,
+     "samples": [
+      {
+       "t": 3664,
+       "text": "@小*** ❤️拍到的同学，收到短✉信可激活课程哦~48小时规划师会联系大家📞，为您讲解上课方式，提供个性规划",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4548,
+       "text": "@蓝*** ❤️拍到的同学，收到短✉信可激活课程哦~48小时规划师会联系大家📞，为您讲解上课方式，提供个性规划",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4848,
+       "text": "@辞*** ❤️拍到的同学，收到短✉信可激活课程哦~48小时规划师会联系大家📞，为您讲解上课方式，提供个性规划",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 4,
+     "samples": [
+      {
+       "t": 4258,
+       "text": "老师28考研可以做择校和备考规划吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 3672,
+       "text": "丁老师，怎么才能成为您的学生？我家孩子已经换了三个规划师。",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2640,
+       "text": "期待、规划",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 4998,
+       "text": "丁老师好，在校大学生写论文的话，需要发表在哪些期刊上含金量高呢？",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 696,
+       "text": "环境工程考研就业是不是大多偏体制内薪资偏低",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 657,
+       "text": "北京财科学院，会计专研以后好就业吗，谢谢",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 3,
+     "samples": [
+      {
+       "t": 937,
+       "text": "穿拉链 拉链头可以不",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 911,
+       "text": "一紧张就想上厕所",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 3067,
+       "text": "快吃饭了一分钟",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 5869,
+       "text": "像考研的时候去选择报考卓越工程师学院的话，对于本科有要求吗？",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5561,
+       "text": "卓越工程师学院对于本科学院有要求吗",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 589,
+       "text": "江西理工冶金工程考研倒计时",
+       "host": "丁爽",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 26,
+     "top": "school",
+     "topN": 17
+    },
+    {
+     "start": 600,
+     "count": 15,
+     "top": "school",
+     "topN": 6
+    },
+    {
+     "start": 1200,
+     "count": 17,
+     "top": "school",
+     "topN": 12
+    },
+    {
+     "start": 1800,
+     "count": 21,
+     "top": "score",
+     "topN": 11
+    },
+    {
+     "start": 2400,
+     "count": 6,
+     "top": "school",
+     "topN": 2
+    },
+    {
+     "start": 3000,
+     "count": 20,
+     "top": "subject",
+     "topN": 15
+    },
+    {
+     "start": 3600,
+     "count": 5,
+     "top": "course",
+     "topN": 2
+    },
+    {
+     "start": 4200,
+     "count": 12,
+     "top": "reexam",
+     "topN": 4
+    },
+    {
+     "start": 4800,
+     "count": 9,
+     "top": "course",
+     "topN": 3
+    },
+    {
+     "start": 5400,
+     "count": 6,
+     "top": "policy",
+     "topN": 2
+    },
+    {
+     "start": 6000,
+     "count": 1,
+     "top": "reexam",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "范老师|2026-12-17|21",
+   "host": "范老师",
+   "date": "2026-12-17",
+   "hour": 21,
+   "title": "考研出分时间提前，距考研2天",
+   "dir": "考研范老师_2541708484018815_考研出分时间提前，距考研2天_2026_12_17_21",
+   "total": 785,
+   "usable": 164,
+   "groups": {
+    "school": 31,
+    "exam": 55,
+    "other": 78
+   },
+   "topics": [
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 29,
+     "samples": [
+      {
+       "t": 2455,
+       "text": "老师，四六级文具袋，考研能用吗？买了孩子说不要叫我退了，",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4221,
+       "text": "老师好：中石油（华东）考点，18号考生什么时间能看考场？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1501,
+       "text": "老师，考四六级文具袋，考研能用吗？买了孩子说不要叫我退",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 23,
+     "samples": [
+      {
+       "t": 2718,
+       "text": "有的其他老师说没出分就准备培训复试班不早吗，毕竟还不知道能不能过国家线",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2626,
+       "text": "老师复试几天",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 3233,
+       "text": "现在孩子在国业过了笔试，考研前一天面试，如果面试过了，研也上了，怎么办？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 22,
+     "samples": [
+      {
+       "t": 1729,
+       "text": "今年听说1月出分是吗？大概几号出分？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 1851,
+       "text": "我刷着过视频说1.12号出分真的吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5422,
+       "text": "我女儿不愿提前去看考场，说留时间多看会书，19号早上提前去考场，这样行吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 22,
+     "samples": [
+      {
+       "t": 5480,
+       "text": "家长替孩子看考场行吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5471,
+       "text": "考试吃饭有啥建议吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 847,
+       "text": "儿子学校安检都在室外",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 19,
+     "samples": [
+      {
+       "t": 1873,
+       "text": "那毕业好几年工作的话本科成绩单要回原来学校教务处开具吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4510,
+       "text": "请问老师，我家儿子保研生，这个寒假最该做的是什么？南京理工大学自动化。",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 488,
+       "text": "怎么感觉报考北京学校的大多在青岛第一中学",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 19,
+     "samples": [
+      {
+       "t": 1463,
+       "text": "老师国家线会降吗英语的",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4040,
+       "text": "去年我儿子考研数学二考了满分，英语三93分，总分446分，已上岸。今天有人在我评论区说是扯淡，是假的",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4162,
+       "text": "政治英语满分都是100吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 12,
+     "samples": [
+      {
+       "t": 1543,
+       "text": "范老师，大范围扩招是不是学历贬值了",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4711,
+       "text": "浙江18万，5年扩招到25万。今年报浙江是不是有福了？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 5211,
+       "text": "老师，现在学校都没出招生计划吗？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 8,
+     "samples": [
+      {
+       "t": 2246,
+       "text": "成级单在家里呢？不在档案袋里",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2284,
+       "text": "档案袋不是不让打开吗？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2302,
+       "text": "自考本科的在档案袋里吗",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 7,
+     "samples": [
+      {
+       "t": 4838,
+       "text": "范老师请给我解释一下什么叫十五五规划。",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 2016,
+       "text": "去年一战上岸，今天在申请博士",
+       "host": "范老师",
+       "date": "2026-12-17"
+      },
+      {
+       "t": 4733,
+       "text": "本校放弃了，二战",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 5093,
+       "text": "计算机科学与技术本科毕业去考公上岸了比考研划算吗？",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "key": "basics",
+     "name": "考研认知与难度判断",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 4643,
+       "text": "多余的会放在考研人数里",
+       "host": "范老师",
+       "date": "2026-12-17"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 4,
+     "top": "timeline",
+     "topN": 1
+    },
+    {
+     "start": 600,
+     "count": 20,
+     "top": "prep",
+     "topN": 18
+    },
+    {
+     "start": 1200,
+     "count": 19,
+     "top": "reexam",
+     "topN": 7
+    },
+    {
+     "start": 1800,
+     "count": 32,
+     "top": "timeline",
+     "topN": 8
+    },
+    {
+     "start": 2400,
+     "count": 24,
+     "top": "score",
+     "topN": 9
+    },
+    {
+     "start": 3000,
+     "count": 12,
+     "top": "subject",
+     "topN": 5
+    },
+    {
+     "start": 3600,
+     "count": 10,
+     "top": "subject",
+     "topN": 7
+    },
+    {
+     "start": 4200,
+     "count": 25,
+     "top": "quota",
+     "topN": 8
+    },
+    {
+     "start": 4800,
+     "count": 11,
+     "top": "quota",
+     "topN": 3
+    },
+    {
+     "start": 5400,
+     "count": 7,
+     "top": "timeline",
+     "topN": 2
+    }
+   ]
+  },
+  {
+   "id": "焦老师|2026-12-18|7",
+   "host": "焦老师",
+   "date": "2026-12-18",
+   "hour": 7,
+   "title": "27考研考前一周三大注意事项",
+   "dir": "焦老师考研_4266532909880640_27考研考前一周三大注意事项_2026_12_18_07",
+   "total": 684,
+   "usable": 314,
+   "groups": {
+    "school": 116,
+    "exam": 81,
+    "other": 117
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 104,
+     "samples": [
+      {
+       "t": 3661,
+       "text": "老师，药学专业明年跨考生物医学工程085400可以吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 1271,
+       "text": "重庆理工大学管理专业好考吗？老师",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2545,
+       "text": "老师，新疆大学法学专业今年多少",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 52,
+     "samples": [
+      {
+       "t": 5193,
+       "text": "老师，在外省复试，是不是等分数出来了再订酒店？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 1011,
+       "text": "焦老师，郑大的粒子物理多少分能进复试",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 1239,
+       "text": "老师湖南大学建筑学学硕多少分进复试",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 48,
+     "samples": [
+      {
+       "t": 1423,
+       "text": "兰州理工大学新能源科学与工程报考中国石油大学的085802((专业学位)动力工程)研究生多少分",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 1326,
+       "text": "老师山东大学，药学专业每年录取分数线多少？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 371,
+       "text": "老师，东南大学通信工程专硕今年分数会降吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "prep",
+     "name": "考前准备与考场事项",
+     "group": "other",
+     "count": 37,
+     "samples": [
+      {
+       "t": 3864,
+       "text": "我就打算20号晚上问问他从酒店回学校了吗？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2192,
+       "text": "老师羽绒服上有金属扣子能通过安检吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 290,
+       "text": "老师羽绒服上有金属扣子能过安检吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "timeline",
+     "name": "出分与时间节点",
+     "group": "other",
+     "count": 22,
+     "samples": [
+      {
+       "t": 3384,
+       "text": "老师，准考证上没显示报考目标院校的学院是正常吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 5235,
+       "text": "老师 今年初试1月底出分，政策有啥变动吗？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2291,
+       "text": "老师，，学校什么时候放寒假",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 17,
+     "samples": [
+      {
+       "t": 4979,
+       "text": "俺今年都二战了，现在还没起床呢，我心好提呀",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 974,
+       "text": "老师！我女儿明天也要考研，她没有一点把握，她没有来得及背，只看完了第一次，她自己都说考不上，",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2043,
+       "text": "一战和二战考试有啥区别吗？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "subject",
+     "name": "科目内容与备考",
+     "group": "exam",
+     "count": 16,
+     "samples": [
+      {
+       "t": 898,
+       "text": "老师，政治大题能用0.7的笔吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2183,
+       "text": "昨天小孩出发去考点哥哥，姐姐，弟弟给他发红包陪他聊到酒店感觉他没有结婚那么紧张他不会过于焦虑",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 4459,
+       "text": "英语专业考研是不是考英语更得手一点",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 12,
+     "samples": [
+      {
+       "t": 592,
+       "text": "老师你好，河南师范大学人工智能今年扩招吗？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 5019,
+       "text": "焦老师，我听几个主播说今年好上岸，扩招的多",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 1380,
+       "text": "扩招是好考吗老师",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "name": "课程资料与报班",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 3664,
+       "text": "老师，你们报班，除了郑州还有哪里分校吗",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2872,
+       "text": "明天考什么课程",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "basics",
+     "name": "考研认知与难度判断",
+     "group": "other",
+     "count": 2,
+     "samples": [
+      {
+       "t": 2937,
+       "text": "老师计算机考硑还有必要考鸣？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2875,
+       "text": "民办考研上岸率多少",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "employment",
+     "name": "就业前景与性价比",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 1778,
+       "text": "云南大学会计专硕未来就业方向咋样？",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "policy",
+     "name": "报考政策与流程",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 4708,
+       "text": "我是有那经济条件没去，所以现在后悔，孩子开学我送她陪她出去玩了几天",
+       "host": "焦老师",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 30,
+     "top": "school",
+     "topN": 12
+    },
+    {
+     "start": 600,
+     "count": 39,
+     "top": "school",
+     "topN": 23
+    },
+    {
+     "start": 1200,
+     "count": 46,
+     "top": "school",
+     "topN": 32
+    },
+    {
+     "start": 1800,
+     "count": 18,
+     "top": "reexam",
+     "topN": 4
+    },
+    {
+     "start": 2400,
+     "count": 69,
+     "top": "score",
+     "topN": 34
+    },
+    {
+     "start": 3000,
+     "count": 41,
+     "top": "prep",
+     "topN": 15
+    },
+    {
+     "start": 3600,
+     "count": 17,
+     "top": "prep",
+     "topN": 7
+    },
+    {
+     "start": 4200,
+     "count": 14,
+     "top": "school",
+     "topN": 4
+    },
+    {
+     "start": 4800,
+     "count": 38,
+     "top": "reexam",
+     "topN": 30
+    },
+    {
+     "start": 5400,
+     "count": 2,
+     "top": "prep",
+     "topN": 1
+    }
+   ]
+  },
+  {
+   "id": "张伟|2026-12-18|8",
+   "host": "张伟",
+   "date": "2026-12-18",
+   "hour": 8,
+   "title": "扩招了！27考研江苏院校复试调剂新变化？",
+   "dir": "张伟老师讲升学_3157399450694667_扩招了！27考研江苏院校复试调剂新变化？_2026_12_18_08",
+   "total": 129,
+   "usable": 45,
+   "groups": {
+    "school": 22,
+    "exam": 21,
+    "other": 2
+   },
+   "topics": [
+    {
+     "key": "school",
+     "name": "院校与专业选择",
+     "group": "school",
+     "count": 20,
+     "samples": [
+      {
+       "t": 2080,
+       "text": "这学校转公办也没几年",
+       "host": "张伟",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 2199,
+       "text": "苏科大这学校怎么样",
+       "host": "张伟",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 3681,
+       "text": "老师，山东的考生，政、英，数，在哪改卷？",
+       "host": "张伟",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "score",
+     "name": "分数与分数线",
+     "group": "exam",
+     "count": 20,
+     "samples": [
+      {
+       "t": 1790,
+       "text": "老师您好，安徽大学，通信工程专业，硕士，今年多少分能上岸",
+       "host": "张伟",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 1022,
+       "text": "南信大地理专业多少分呢",
+       "host": "张伟",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 642,
+       "text": "南林 家居院 0855机械 专硕，至少考多少上岸呢，会扩吗",
+       "host": "张伟",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "quota",
+     "name": "招生计划与扩招缩招",
+     "group": "school",
+     "count": 2,
+     "samples": [
+      {
+       "t": 3618,
+       "text": "标红字的学校是啥意思，要二次扩招吗",
+       "host": "张伟",
+       "date": "2026-12-18"
+      },
+      {
+       "t": 682,
+       "text": "南京师范大学生物扩招了吗",
+       "host": "张伟",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "basics",
+     "name": "考研认知与难度判断",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 582,
+       "text": "这次考试难度大不大",
+       "host": "张伟",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "plan",
+     "name": "备考阶段与时间规划",
+     "group": "exam",
+     "count": 1,
+     "samples": [
+      {
+       "t": 1640,
+       "text": "江科大能源动力，大二男孩",
+       "host": "张伟",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "key": "reexam",
+     "name": "复试与调剂",
+     "group": "other",
+     "count": 1,
+     "samples": [
+      {
+       "t": 2439,
+       "text": "老师，南工程电气专硕，方向1，您估计今年的复试线大约多少？预估今年比往年高还是低？",
+       "host": "张伟",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "start": 0,
+     "count": 11,
+     "top": "school",
+     "topN": 6
+    },
+    {
+     "start": 600,
+     "count": 11,
+     "top": "score",
+     "topN": 6
+    },
+    {
+     "start": 1200,
+     "count": 5,
+     "top": "score",
+     "topN": 3
+    },
+    {
+     "start": 1800,
+     "count": 9,
+     "top": "school",
+     "topN": 5
+    },
+    {
+     "start": 2400,
+     "count": 4,
+     "top": "score",
+     "topN": 2
+    },
+    {
+     "start": 3000,
+     "count": 1,
+     "top": "score",
+     "topN": 1
+    },
+    {
+     "start": 3600,
+     "count": 4,
+     "top": "school",
+     "topN": 3
     }
    ]
   }

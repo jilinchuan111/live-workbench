@@ -3,16 +3,16 @@
   "title": "留资直播间工作台",
   "subtitle": "小风车留资为核心 · 场次可复盘 / 周期可对比 / 账号可拆分 / 投流可算账",
   "source": "钉钉小风车表(场次/线索) + 微信转化xlsx(2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10, 2026-11 赢单) 合并",
-  "generated_at": "2026-12-21 09:15",
+  "generated_at": "2026-12-22 09:17",
   "stats": {
-   "sessions": 1443,
+   "sessions": 1449,
    "hosts": 10,
    "accounts": 3,
    "months": 9,
    "date_min": "2026-04-07",
-   "date_max": "2026-12-20",
-   "leads": 59722,
-   "cost": 3406721.92,
+   "date_max": "2026-12-21",
+   "leads": 60402,
+   "cost": 3435985.94,
    "win_total": 395,
    "amount_total": 12862126.23,
    "win_months_injected": [
@@ -3801,6 +3801,22 @@
    "amount": 0.0
   },
   {
+   "d": "2026-12-21",
+   "h": "波波",
+   "a": "张雪峰团队教你考研",
+   "sl": "18:30-20:30",
+   "e": 263498,
+   "w": 14522,
+   "i": 221,
+   "c": 352,
+   "l": 100,
+   "al": 45,
+   "cst": 1841.88,
+   "du": 120,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
    "d": "2026-09-28",
    "h": "檀祥",
    "a": "张雪峰团队考研优质讲座",
@@ -4969,6 +4985,22 @@
    "amount": 0.0
   },
   {
+   "d": "2026-12-21",
+   "h": "檀祥",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "18:30-20:30",
+   "e": 127451,
+   "w": 10064,
+   "i": 174,
+   "c": 233,
+   "l": 90,
+   "al": 42,
+   "cst": 4093.94,
+   "du": 120,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
    "d": "2026-11-17",
    "h": "檀祥",
    "a": "张雪峰团队考研优质讲座",
@@ -5829,6 +5861,22 @@
    "al": 14,
    "cst": 1084.59,
    "du": 120,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
+   "d": "2026-12-21",
+   "h": "高苏皖",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "10:30-12:00",
+   "e": 88420,
+   "w": 5614,
+   "i": 185,
+   "c": 160,
+   "l": 47,
+   "al": 21,
+   "cst": 2937.53,
+   "du": 90,
    "win": 0,
    "amount": 0.0
   },
@@ -15033,6 +15081,22 @@
    "amount": 0.0
   },
   {
+   "d": "2026-12-21",
+   "h": "大彬",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "20:30-23:00",
+   "e": 308455,
+   "w": 22557,
+   "i": 426,
+   "c": 413,
+   "l": 199,
+   "al": 123,
+   "cst": 9580.01,
+   "du": 150,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
    "d": "2026-08-20",
    "h": "高苏皖",
    "a": "张雪峰团队教你考研",
@@ -16677,6 +16741,22 @@
    "al": 9,
    "cst": 1037.57,
    "du": 120,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
+   "d": "2026-12-21",
+   "h": "波波",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "12:00-15:00",
+   "e": 188959,
+   "w": 16454,
+   "i": 446,
+   "c": 537,
+   "l": 197,
+   "al": 102,
+   "cst": 8021.8,
+   "du": 180,
    "win": 0,
    "amount": 0.0
   },
@@ -20836,6 +20916,22 @@
    "l": 17,
    "al": 10,
    "cst": 1811.43,
+   "du": 120,
+   "win": 0,
+   "amount": 0.0
+  },
+  {
+   "d": "2026-12-21",
+   "h": "高苏皖",
+   "a": "张雪峰团队考研优质讲座",
+   "sl": "15:00-17:00",
+   "e": 61773,
+   "w": 5848,
+   "i": 155,
+   "c": 122,
+   "l": 47,
+   "al": 29,
+   "cst": 2788.86,
    "du": 120,
    "win": 0,
    "amount": 0.0
@@ -25549,7 +25645,7 @@
    },
    {
     "m": "2026-12",
-    "leads": 2654,
+    "leads": 3334,
     "win": 0,
     "amount": 0
    }
@@ -25985,7 +26081,7 @@
    {
     "m": "2026-12",
     "host": "大彬",
-    "leads": 469,
+    "leads": 668,
     "win": 0,
     "amount": 0
    },
@@ -25999,14 +26095,14 @@
    {
     "m": "2026-12",
     "host": "檀祥",
-    "leads": 544,
+    "leads": 634,
     "win": 0,
     "amount": 0
    },
    {
     "m": "2026-12",
     "host": "波波",
-    "leads": 1058,
+    "leads": 1355,
     "win": 0,
     "amount": 0
    },
@@ -26027,7 +26123,7 @@
    {
     "m": "2026-12",
     "host": "高苏皖",
-    "leads": 182,
+    "leads": 276,
     "win": 0,
     "amount": 0
    }
@@ -26148,14 +26244,14 @@
    {
     "m": "2026-12",
     "acc": "张雪峰团队教你考研",
-    "leads": 538,
+    "leads": 638,
     "win": 0,
     "amount": 0
    },
    {
     "m": "2026-12",
     "acc": "张雪峰团队考研优质讲座",
-    "leads": 2116,
+    "leads": 2696,
     "win": 0,
     "amount": 0
    }
@@ -26165,7 +26261,7 @@
  },
  "ipLive": {
   "source": "钉钉在线表格「IP 数据总览」(node o14dA3GK8gzy14bKIEqQRQMPJ9ekBD76)，每日 10:00 自动同步",
-  "generated_at": "2026-12-21 09:15",
+  "generated_at": "2026-12-22 09:17",
   "people": {
    "郭剑": {
     "rows": [
@@ -27415,6 +27511,114 @@
       "follow": 6,
       "onlineRange": "13-17",
       "comments": 15,
+      "fans": 1
+     },
+     {
+      "date": "2026-12-12",
+      "expo": 4340,
+      "enter": 458,
+      "enterRate": 10.55,
+      "enterRateRaw": 10.6,
+      "stay": 1.9,
+      "follow": 3,
+      "onlineRange": "16-27",
+      "comments": 11,
+      "fans": 1
+     },
+     {
+      "date": "2026-12-14",
+      "expo": 1938,
+      "enter": 330,
+      "enterRate": 17.03,
+      "enterRateRaw": 17.1,
+      "stay": 1.0,
+      "follow": 3,
+      "onlineRange": "9--16",
+      "comments": 4,
+      "fans": 1
+     },
+     {
+      "date": "2026-12-15",
+      "expo": 9549,
+      "enter": 355,
+      "enterRate": 3.72,
+      "enterRateRaw": 3.7,
+      "stay": 1.6,
+      "follow": 1,
+      "onlineRange": "9--17",
+      "comments": 11,
+      "fans": 2
+     },
+     {
+      "date": "2026-12-16",
+      "expo": 6106,
+      "enter": 344,
+      "enterRate": 5.63,
+      "enterRateRaw": 5.6,
+      "stay": 2.0,
+      "follow": 0,
+      "onlineRange": "11--22",
+      "comments": 5,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-16",
+      "expo": 4570,
+      "enter": 384,
+      "enterRate": 8.4,
+      "enterRateRaw": 8.4,
+      "stay": 2.3,
+      "follow": 2,
+      "onlineRange": "13-20",
+      "comments": 15,
+      "fans": 1
+     },
+     {
+      "date": "2026-12-17",
+      "expo": 6232,
+      "enter": 338,
+      "enterRate": 5.42,
+      "enterRateRaw": 5.4,
+      "stay": 0.9,
+      "follow": 2,
+      "onlineRange": "6--11",
+      "comments": 4,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-18",
+      "expo": 10000,
+      "enter": 1094,
+      "enterRate": 10.94,
+      "enterRateRaw": 10.7,
+      "stay": 0.5,
+      "follow": 6,
+      "onlineRange": "15-26",
+      "comments": 24,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-19",
+      "expo": 6575,
+      "enter": 1550,
+      "enterRate": 23.57,
+      "enterRateRaw": 23.6,
+      "stay": 0.5,
+      "follow": 4,
+      "onlineRange": "15-24",
+      "comments": 19,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-20",
+      "expo": 2461,
+      "enter": 698,
+      "enterRate": 28.36,
+      "enterRateRaw": 28.4,
+      "stay": 1.0,
+      "follow": 7,
+      "onlineRange": "14-29",
+      "comments": 23,
       "fans": 1
      }
     ]
@@ -28788,6 +28992,18 @@
       "onlineRange": "11--21",
       "comments": 20,
       "fans": 0
+     },
+     {
+      "date": "2026-12-21",
+      "expo": 2069,
+      "enter": 620,
+      "enterRate": 29.97,
+      "enterRateRaw": 30.0,
+      "stay": 0.8,
+      "follow": 5,
+      "onlineRange": "6--18",
+      "comments": 13,
+      "fans": 0
      }
     ]
    },
@@ -29740,6 +29956,18 @@
       "onlineRange": "96-155",
       "comments": 90,
       "fans": 7
+     },
+     {
+      "date": "2026-12-20",
+      "expo": 8183,
+      "enter": 2344,
+      "enterRate": 28.64,
+      "enterRateRaw": 28.7,
+      "stay": 1.7,
+      "follow": 30,
+      "onlineRange": "95-143",
+      "comments": 73,
+      "fans": 3
      }
     ]
    },
@@ -29803,6 +30031,42 @@
       "follow": 11,
       "onlineRange": "0-12",
       "comments": 9,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-15",
+      "expo": 1586,
+      "enter": 378,
+      "enterRate": 23.83,
+      "enterRateRaw": 23.8,
+      "stay": 0.5,
+      "follow": 2,
+      "onlineRange": "5--12",
+      "comments": 6,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-16",
+      "expo": 984,
+      "enter": 355,
+      "enterRate": 36.08,
+      "enterRateRaw": 36.1,
+      "stay": 0.4,
+      "follow": 3,
+      "onlineRange": "3--8",
+      "comments": 5,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-19",
+      "expo": 2017,
+      "enter": 539,
+      "enterRate": 26.72,
+      "enterRateRaw": 26.7,
+      "stay": 0.4,
+      "follow": 5,
+      "onlineRange": "7--14",
+      "comments": 13,
       "fans": 0
      }
     ]
@@ -29988,6 +30252,42 @@
       "onlineRange": "8-16",
       "comments": 10,
       "fans": 0
+     },
+     {
+      "date": "2026-12-17",
+      "expo": 3327,
+      "enter": 243,
+      "enterRate": 7.3,
+      "enterRateRaw": 7.3,
+      "stay": 1.4,
+      "follow": 3,
+      "onlineRange": "10-16",
+      "comments": 6,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-19",
+      "expo": 4624,
+      "enter": 1652,
+      "enterRate": 35.73,
+      "enterRateRaw": 35.8,
+      "stay": 0.3,
+      "follow": 8,
+      "onlineRange": "23-44",
+      "comments": 10,
+      "fans": 0
+     },
+     {
+      "date": "2026-12-20",
+      "expo": 2834,
+      "enter": 519,
+      "enterRate": 18.31,
+      "enterRateRaw": 18.3,
+      "stay": 0.8,
+      "follow": 8,
+      "onlineRange": "12-22",
+      "comments": 19,
+      "fans": 1
      }
     ]
    },

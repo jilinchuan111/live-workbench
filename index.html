@@ -384,6 +384,14 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
 .load-warn{margin:14px 24px 0;padding:10px 14px;border:1px solid var(--red);background:var(--red-bg);border-radius:10px;color:var(--red);font-size:13px;font-weight:600}
 @media(max-width:880px){ .load-warn{margin:10px 14px 0} }
 
+/* ============ 数据对比页（月份对比 / 主播对比）选择器 ============ */
+.cmp-pick-row{display:flex;align-items:flex-start}
+.cmp-objects{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.cmp-check{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid var(--border);border-radius:14px;font-size:12px;color:var(--text2);cursor:pointer;background:var(--surface);transition:all .15s;user-select:none}
+.cmp-check:hover{border-color:var(--primary);color:var(--text)}
+.cmp-check input{accent-color:var(--primary);margin:0}
+.cmp-check.on{border-color:var(--primary);background:var(--primary-bg);color:var(--primary);font-weight:600}
+
 </style>
 <!-- 云端调用改由同域桥接页 bridge.html 代发（跨域会被云服务 403），本页不再加载 SDK -->
 </head>
@@ -436,8 +444,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
       <div class="nav-item" data-page="win"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 4H4v2a3 3 0 0 0 3 3M17 4h3v2a3 3 0 0 1-3 3"/></svg>成交转化</div>
       <div class="nav-item" data-page="perf"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>业绩归属</div>
       <div class="nav-item" data-page="iplive"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>IP 直播数据</div>
-      <div class="nav-item" data-page="actions"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>复盘行动追踪
-        <span class="badge" id="todo-badge">0</span></div>
+      <div class="nav-item" data-page="compare"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M11 20V5M17 20v-11"/><path d="M3 20h18"/></svg>数据对比</div>
       <div class="nav-item" data-page="comments"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 10h8M8 14h5"/></svg>评论×话题方向</div>
       <div class="nav-item" data-page="drafts"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>话术优化稿库
         <span class="badge" id="drafts-badge">0</span></div>
@@ -532,7 +539,7 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
       <div class="section-title"><span class="bar"></span><span id="host-trend-sec">月度线索走势</span><span class="hint">点击上方业绩卡可下钻单个主播</span></div>
       <div class="card"><h3 id="ch-host-month-title">月度线索趋势</h3><div class="chart tall" id="ch-host-month"></div></div>
 
-      <div class="section-title"><span class="bar"></span>分时段表现<span class="hint">按开播时间分档：早 / 上午 / 下午 / 晚 / 夜</span></div>
+      <div class="section-title"><span class="bar"></span>分时段表现<span class="hint">早场 0:00–8:59 · 上午场 9:00–11:59 · 下午场 12:00–17:59 · 晚场 18:00–21:59 · 夜场 22:00–23:59（按开播时间分档）</span></div>
       <div class="card"><h3>时段档：线索量 vs 转化效率</h3><div class="chart tall" id="ch-slot"></div></div>
 
       <div class="section-title"><span class="bar"></span>主播明细矩阵</div>
@@ -635,33 +642,21 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
       <div class="summary-card" id="perf-summary"></div>
     </div>
 
-    <!-- ============ 复盘行动追踪 ============ -->
-    <div class="page" id="page-actions">
-      <div class="section-title"><span class="bar"></span>新增复盘行动</div>
-      <div class="card">
-        <div class="act-form">
-          <input class="select" id="act-title" placeholder="行动项标题（必填），例：抽取大彬 1 场逐字稿做话术诊断">
-          <input class="select" id="act-owner" placeholder="负责人，如 尧哥 / 苏婉">
-          <input class="select" id="act-dim" placeholder="关联维度：主播 / 账号 / 月份">
-          <input class="select" id="act-due" type="date">
-          <select class="select" id="act-prio"><option value="P1">优先级：P1 重要</option><option value="P0">P0 紧急</option><option value="P2">P2 常规</option></select>
-          <textarea id="act-detail" placeholder="验收口径 / 备注（做到什么程度算完成，可量化最好）"></textarea>
-          <button class="btn primary" id="act-add">+ 添加行动</button>
-        </div>
+    <!-- ============ 数据对比（月份对比 / 主播对比） ============ -->
+    <div class="page" id="page-compare">
+      <div class="tabs" id="cmp-tabs">
+        <div class="tab active" data-tab="month">月份对比</div>
+        <div class="tab" data-tab="host">主播对比</div>
       </div>
-
-      <div class="section-title"><span class="bar"></span>行动清单<span class="hint">本机保存 · 可用右侧导出 / 导入 JSON 在同事间共享，不回写钉钉</span></div>
-      <div class="act-sync-bar">
-        <span class="hint" id="act-sync-status">存储：本机浏览器（localStorage）· 导出 / 导入 JSON 即可跨设备、同事间同步</span>
-        <button class="btn mini" id="act-export" type="button">⬇ 导出行动 JSON</button>
-        <label class="btn mini act-import-label" for="act-import-file">⬆ 导入行动 JSON</label>
-        <input type="file" id="act-import-file" accept="application/json,.json" style="display:none">
-        <button class="btn mini" id="act-copy" type="button">📋 复制行动文本</button>
+      <div class="section-title"><span class="bar"></span><span id="cmp-sec-title">月份对比</span><span class="hint" id="cmp-range-hint"></span></div>
+      <div class="card" style="margin-bottom:14px">
+        <div class="cmp-pick-row"><span class="hint" id="cmp-obj-label" style="flex:none;margin-right:8px">对比月份</span><div class="cmp-objects" id="cmp-objects"></div></div>
+        <div class="cmp-pick-row" style="margin-top:10px"><span class="hint" style="flex:none;margin-right:8px">对比指标</span><div class="cmp-objects" id="cmp-metrics"></div></div>
+        <div class="hint" id="cmp-scope-hint" style="margin-top:10px"></div>
       </div>
-      <div id="actions-list"></div>
-
-      <div class="section-title"><span class="bar"></span>总结分析与优化整改<span class="hint">三段式 · 可直接复制到周报/日报</span></div>
-      <div class="summary-card" id="actions-summary"></div>
+      <div id="cmp-charts"></div>
+      <div class="section-title"><span class="bar"></span>对比明细表<span class="hint">数值并列对比 · 可用右上角「导出CSV」导出本表</span></div>
+      <div class="card" id="cmp-table"></div>
     </div>
 
     <!-- ============ IP 直播数据 ============ -->
@@ -752,6 +747,38 @@ input[type="date"].select::-webkit-calendar-picker-indicator{cursor:pointer;opac
         <div class="tabs" id="drafts-tabs"></div>
         <div id="drafts-list"></div>
       </div>
+
+      <!-- ============ 复盘行动追踪（已从侧边栏隐藏，归档到稿库页最下方，功能保留） ============ -->
+      <details class="foot-details" id="actions-fold" style="margin-top:18px">
+        <summary>复盘行动追踪（已归档 · 点击展开）</summary>
+        <div class="foot-details-body">
+          <div class="section-title" style="margin-top:6px"><span class="bar"></span>新增复盘行动</div>
+          <div class="card">
+            <div class="act-form">
+              <input class="select" id="act-title" placeholder="行动项标题（必填），例：抽取大彬 1 场逐字稿做话术诊断">
+              <input class="select" id="act-owner" placeholder="负责人，如 尧哥 / 苏婉">
+              <input class="select" id="act-dim" placeholder="关联维度：主播 / 账号 / 月份">
+              <input class="select" id="act-due" type="date">
+              <select class="select" id="act-prio"><option value="P1">优先级：P1 重要</option><option value="P0">P0 紧急</option><option value="P2">P2 常规</option></select>
+              <textarea id="act-detail" placeholder="验收口径 / 备注（做到什么程度算完成，可量化最好）"></textarea>
+              <button class="btn primary" id="act-add">+ 添加行动</button>
+            </div>
+          </div>
+
+          <div class="section-title"><span class="bar"></span>行动清单<span class="hint">本机保存 · 可用右侧导出 / 导入 JSON 在同事间共享，不回写钉钉</span></div>
+          <div class="act-sync-bar">
+            <span class="hint" id="act-sync-status">存储：本机浏览器（localStorage）· 导出 / 导入 JSON 即可跨设备、同事间同步</span>
+            <button class="btn mini" id="act-export" type="button">⬇ 导出行动 JSON</button>
+            <label class="btn mini act-import-label" for="act-import-file">⬆ 导入行动 JSON</label>
+            <input type="file" id="act-import-file" accept="application/json,.json" style="display:none">
+            <button class="btn mini" id="act-copy" type="button">📋 复制行动文本</button>
+          </div>
+          <div id="actions-list"></div>
+
+          <div class="section-title"><span class="bar"></span>总结分析与优化整改<span class="hint">三段式 · 可直接复制到周报/日报</span></div>
+          <div class="summary-card" id="actions-summary"></div>
+        </div>
+      </details>
     </div>
   </main>
 </div>
@@ -965,7 +992,7 @@ function collectUrlState() {
   const p = {
     page: state.page, acc: state.account, host: state.host, mode: state.mode,
     ms: state.mStart, me: state.mEnd, ds: state.dStart, de: state.dEnd,
-    ap: state.accPath, rk: state.rankDim, ip: state.ipLivePerson
+    ap: state.accPath, rk: state.rankDim, ip: state.ipLivePerson, cmp: state.cmpTab || 'month'
   };
   return Object.keys(p).map(k => k + '=' + encodeURIComponent(p[k] == null ? '' : p[k])).join('&');
 }
@@ -988,6 +1015,7 @@ function applyUrlState() {
     const hosts = (DATA.filters && DATA.filters.hosts) || [];
     const st = (DATA.meta && DATA.meta.stats) || {};
     if (kv.page && document.getElementById('page-' + kv.page)) state.page = kv.page;
+    if (kv.cmp === 'month' || kv.cmp === 'host') state.cmpTab = kv.cmp;
     if (kv.acc && (kv.acc === '__all__' || accs.indexOf(kv.acc) >= 0)) state.account = kv.acc;
     if (kv.host && (kv.host === '__all__' || hosts.indexOf(kv.host) >= 0)) state.host = kv.host;
     if (kv.mode === 'day' || kv.mode === 'month') state.mode = kv.mode;
@@ -1541,6 +1569,7 @@ const PAGE_META = {
   win: '成交转化',
   perf: '业绩归属',
   iplive: 'IP 直播数据',
+  compare: '数据对比',
   actions: '复盘行动追踪',
   comments: '评论×话题方向',
   drafts: '话术优化稿库',
@@ -1581,6 +1610,7 @@ function renderPage(page) {
   else if (page === 'win') renderWin();
   else if (page === 'perf') renderPerf();
   else if (page === 'iplive') renderIpView();
+  else if (page === 'compare') renderCompare();
   else if (page === 'actions') renderActions();
   else if (page === 'comments') {
     if (!cmtLoaded && !cmtFailed) { showCmtLoading(); ensureCmtLoaded(); }
@@ -1589,6 +1619,7 @@ function renderPage(page) {
     ensureDeletionsLoaded();
     if (!draftsLoaded && !draftsFailed) { showDraftsLoading(); ensureDraftsLoaded(); }
     else renderDrafts();
+    renderActions();   // 复盘行动追踪已归档到稿库页最下方，进入稿库页时同步刷新
   }
 }
 /* ============ 话术优化稿库 ============ */
@@ -2237,6 +2268,9 @@ function slotOf(sl) {
   if (h < 22) return '晚场';
   return '夜场';
 }
+/* 时段档时间范围（2026-12-31 需求：每档必须标出几点到几点，与 slotOf 的分档小时一一对应） */
+const SLOT_RANGE = { '早场': '0~9点', '上午场': '9~12点', '下午场': '12~18点', '晚场': '18~22点', '夜场': '22~24点', '未知时段': '未记录' };
+const slotLabel = s => SLOT_RANGE[s] ? s + ' ' + SLOT_RANGE[s] : s;
 
 function renderHost() {
   const rows = filteredSessions();
@@ -2343,7 +2377,7 @@ function renderHost() {
     tooltip: chartTip(),
     legend: chartLegend(),
     grid: chartGrid(50),
-    xAxis: { type: 'category', data: slots, ...AXIS },
+    xAxis: { type: 'category', data: slots.map(slotLabel), ...AXIS, axisLabel: { ...AXIS.axisLabel, interval: 0, fontSize: 11 } },
     yAxis: [{ type: 'value', name: '线索数', ...AXIS }, { type: 'value', name: '观看-线索率', ...AXIS, axisLabel: { formatter: v => (v * 100).toFixed(2) + '%' } }],
     series: [
       { name: '线索总数', type: 'bar', data: slotAgg.map(s => s.leads), itemStyle: { color: BLUE, borderRadius: [4, 4, 0, 0] }, barWidth: '42%' },
@@ -3237,6 +3271,199 @@ function copyActionsText() {
 }
 
 
+/* ============ 数据对比（月份对比 / 主播对比） ============
+   展示逻辑（2026-12-31 需求评估）：不同指标单位不同（人数 / 比率 / 金额），
+   混在同一坐标系会互相压扁；因此采用「一指标一图」的小多图方案：
+   每个选中指标独立一张柱状图（同图内单位一致，柱高可比），
+   月份按时间先后排列、主播按该指标降序排列（最优者标红），
+   下方附数值明细表可一键导出 CSV。 */
+const CMP_METRICS = [
+  ['flow', '流量规模', [
+    ['leads', '线索总数', x => x.leads, fmtNum],
+    ['sessions', '直播场次', x => x.sessions, fmtNum],
+    ['avgLeads', '场均线索', x => x.avgLeads, d1s],
+    ['watch', '观看人数', x => x.watch, fmtNum],
+    ['exposure', '曝光人数', x => x.exposure, fmtNum],
+    ['natleads', '自然流线索', x => x.natleads, fmtNum],
+    ['adleads', '投流线索', x => x.adleads, fmtNum],
+  ]],
+  ['eff', '转化效率', [
+    ['rateView', '曝光-观看率', x => x.rateView, fmtPct],
+    ['rateLead', '观看-线索率', x => x.rateLead, fmtPct],
+    ['adRatio', '投流线索占比', x => x.adRatio, fmtPct1],
+    ['rateWinLead', '线索-赢单率', x => x.rateWinLead, fmtPct],
+  ]],
+  ['cost', '成本与产出', [
+    ['cost', '广告消耗', x => x.cost, fmtMoney],
+    ['cpl', 'CPL成本', x => x.cpl, fmtMoney2],
+    ['baseCost', '基础成本', x => x.baseCost, fmtMoney2],
+    ['win', '赢单数', x => x.win, fmtNum],
+    ['amount', '赢单金额', x => x.amount, fmtMoney],
+  ]],
+];
+function cmpAllMetrics() { return CMP_METRICS.reduce((a, g) => a.concat(g[2]), []); }
+function cmpMetric(key) { return cmpAllMetrics().find(m => m[0] === key); }
+
+function cmpDefaults() {
+  const months = DATA.filters.months || [];
+  if (!state.cmpSelMonths || !state.cmpSelMonths.length) state.cmpSelMonths = months.slice(-3).slice();
+  if (!state.cmpSelHosts || !state.cmpSelHosts.length) {
+    const rows = DATA.sessions.filter(s => accMatch(s.a) && inPeriod(s.d));
+    const byHost = groupBy(rows, r => r.h);
+    state.cmpSelHosts = Object.keys(byHost)
+      .map(h => ({ h, leads: agg(byHost[h]).leads }))
+      .sort((a, b) => b.leads - a.leads).slice(0, 5).map(x => x.h);
+  }
+  if (!state.cmpMetrics || !state.cmpMetrics.length) state.cmpMetrics = ['leads', 'avgLeads', 'cpl', 'baseCost'];
+}
+
+function cmpMonthRows() {
+  // 月份对比：跟随顶部「账号 / 主播」筛选，但横跨全部月份（不受顶部时间区间限制，否则只能看到一段）
+  return DATA.sessions.filter(s => accMatch(s.a) && hostMatch(s.h));
+}
+function cmpHostRows() {
+  // 主播对比：跟随顶部「账号」筛选与时间区间；对比对象本身由勾选决定，不再叠加顶部主播筛选
+  return DATA.sessions.filter(s => accMatch(s.a) && inPeriod(s.d));
+}
+
+function renderCompare() {
+  cmpDefaults();
+  const isMonth = state.cmpTab !== 'host';
+  const cmpTabs = document.getElementById('cmp-tabs');
+  if (cmpTabs) cmpTabs.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x.dataset.tab === (isMonth ? 'month' : 'host')));
+  const secTitle = document.getElementById('cmp-sec-title');
+  const objLabel = document.getElementById('cmp-obj-label');
+  const rangeHintEl = document.getElementById('cmp-range-hint');
+  const scopeHint = document.getElementById('cmp-scope-hint');
+  if (secTitle) secTitle.innerText = isMonth ? '月份对比' : '主播对比';
+  if (objLabel) objLabel.innerText = isMonth ? '对比月份' : '对比主播';
+
+  // 对比对象
+  const candidates = isMonth
+    ? (DATA.filters.months || []).map(m => ({ key: m, label: parseInt(m.slice(5), 10) + '月' }))
+    : (() => {
+        const pool = DATA.sessions.filter(s => accMatch(s.a));
+        const byHost = groupBy(pool, r => r.h);
+        const order = DATA.filters.hosts || Object.keys(byHost);
+        return order.filter(h => byHost[h]).map(h => ({ key: h, label: h }));
+      })();
+  const selKeys = isMonth ? state.cmpSelMonths : state.cmpSelHosts;
+  const picked = candidates.filter(c => selKeys.indexOf(c.key) >= 0);
+  const objectsBox = document.getElementById('cmp-objects');
+  if (objectsBox) {
+    objectsBox.innerHTML =
+      '<button class="btn mini" id="cmp-all-objs" type="button" title="一键勾选全部对比对象">全选</button>' +
+      candidates.map(c => `<label class="cmp-check ${selKeys.indexOf(c.key) >= 0 ? 'on' : ''}"><input type="checkbox" data-key="${escHtml(c.key)}" ${selKeys.indexOf(c.key) >= 0 ? 'checked' : ''}>${escHtml(c.label)}</label>`).join('');
+    objectsBox.querySelectorAll('input[type=checkbox]').forEach(inp => inp.addEventListener('change', () => {
+      const k = inp.dataset.key;
+      const arr = isMonth ? state.cmpSelMonths : state.cmpSelHosts;
+      const i = arr.indexOf(k);
+      if (inp.checked && i < 0) arr.push(k);
+      if (!inp.checked && i >= 0) arr.splice(i, 1);
+      if (!arr.length) { toast('至少保留一个对比对象'); inp.checked = true; if (i < 0) arr.push(k); }
+      renderCompare();
+    }));
+    const allBtn = document.getElementById('cmp-all-objs');
+    if (allBtn) allBtn.addEventListener('click', () => {
+      const all = candidates.map(c => c.key);
+      if (isMonth) state.cmpSelMonths = all.slice(); else state.cmpSelHosts = all.slice();
+      renderCompare();
+    });
+  }
+
+  // 对比指标（分组勾选）
+  const metricsBox = document.getElementById('cmp-metrics');
+  if (metricsBox) {
+    metricsBox.innerHTML = CMP_METRICS.map(g =>
+      '<span class="hint" style="flex:none;margin-right:4px;align-self:center">' + g[1] + '</span>' +
+      g[2].map(m => `<label class="cmp-check ${state.cmpMetrics.indexOf(m[0]) >= 0 ? 'on' : ''}"><input type="checkbox" data-key="${m[0]}" ${state.cmpMetrics.indexOf(m[0]) >= 0 ? 'checked' : ''}>${m[1]}</label>`).join('')
+    ).join('');
+    metricsBox.querySelectorAll('input[type=checkbox]').forEach(inp => inp.addEventListener('change', () => {
+      const k = inp.dataset.key;
+      const i = state.cmpMetrics.indexOf(k);
+      if (inp.checked && i < 0) state.cmpMetrics.push(k);
+      if (!inp.checked && i >= 0) state.cmpMetrics.splice(i, 1);
+      if (!state.cmpMetrics.length) { toast('至少保留一个对比指标'); inp.checked = true; if (i < 0) state.cmpMetrics.push(k); }
+      renderCompare();
+    }));
+  }
+
+  if (rangeHintEl) rangeHintEl.innerText = '账号：' + (state.account === '__all__' ? '全部' : state.account) +
+    (isMonth ? (state.host === '__all__' ? ' · 全部主播' : ' · 主播：' + state.host) : '') +
+    (isMonth ? ' · 全部月份' : (state.mode === 'day' ? ` · 区间 ${state.dStart} ~ ${state.dEnd}` : ` · 区间 ${state.mStart} ~ ${state.mEnd}`));
+  if (scopeHint) scopeHint.innerText = isMonth
+    ? '口径：跟随顶部「账号 / 主播」筛选；月份横跨全部月份（不受顶部时间区间限制），按月份聚合后对比。'
+    : '口径：跟随顶部「账号」筛选与时间区间；对比主播由上方勾选决定（与顶部「主播」筛选解耦）。柱状图按该指标降序排列，最优者标红；下方明细表附均值对照。';
+
+  // 数据与聚合
+  const rows = isMonth ? cmpMonthRows() : cmpHostRows();
+  const groups = isMonth
+    ? groupBy(rows, r => r.d.slice(0, 7))
+    : groupBy(rows, r => r.h);
+  const aggs = picked.map(c => ({ key: c.key, label: c.label, a: agg(groups[c.key] || []) }));
+  const mets = state.cmpMetrics.map(cmpMetric).filter(Boolean);
+  if (!aggs.length || !mets.length) {
+    document.getElementById('cmp-charts').innerHTML = '<div class="card empty"><div class="e-title">请先勾选对比对象与指标</div><div class="e-desc">上方勾选至少 1 个' + (isMonth ? '月份' : '主播') + '和 1 个指标后自动出图。</div></div>';
+    document.getElementById('cmp-table').innerHTML = '';
+    return;
+  }
+
+  // 小多图：一指标一图，同图内单位一致
+  const chartsBox = document.getElementById('cmp-charts');
+  chartsBox.innerHTML = mets.map((m, i) =>
+    `<div class="card" style="margin-bottom:12px"><h3>${m[1]}<span class="sub">${isMonth ? '各月对比 · 按时间先后' : '各主播对比 · 按该指标降序，最优标红'}</span></h3><div class="chart" id="cmp-ch-${m[0]}" style="height:240px"></div></div>`
+  ).join('');
+  mets.forEach(m => {
+    const data = aggs.slice().map(x => ({ key: x.key, label: x.label, v: m[2](x.a) }));
+    if (!isMonth) data.sort((p, q) => ((q.v == null || isNaN(q.v) || q.v === 0) ? -1e18 : q.v) - ((p.v == null || isNaN(p.v) || p.v === 0) ? -1e18 : p.v));
+    const finite = data.filter(d => d.v != null && isFinite(d.v) && d.v !== 0);
+    const isCost = m[0] === 'cpl' || m[0] === 'baseCost' || m[0] === 'cost';
+    // 成本类越低越好 → 标红最低者；其余越高越好 → 标红最高者
+    const best = finite.length ? (isCost ? finite.reduce((a, b) => (b.v < a.v ? b : a)) : finite.reduce((a, b) => (b.v > a.v ? b : a))) : null;
+    renderChart('cmp-ch-' + m[0], {
+      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: v => (v == null || isNaN(v)) ? '—' : m[3](v) },
+      grid: { left: 10, right: 30, top: 28, bottom: 26, containLabel: true },
+      xAxis: { type: 'category', data: data.map(d => d.label), ...AXIS, axisLabel: { ...AXIS.axisLabel, interval: 0 } },
+      yAxis: { type: 'value', name: m[1], ...AXIS },
+      series: [{
+        type: 'bar', barWidth: '45%',
+        data: data.map(d => (d.v == null || isNaN(d.v)) ? 0 : +d.v.toFixed(4)),
+        itemStyle: {
+          color: p => (best && data[p.dataIndex] === best) ? RED : BLUE,
+          borderRadius: [4, 4, 0, 0]
+        },
+        label: { show: true, position: 'top', formatter: p => (p.value === 0 && (data[p.dataIndex].v == null || isNaN(data[p.dataIndex].v))) ? '—' : m[3](p.value), color: '#646a73', fontSize: 11 }
+      }]
+    });
+  });
+
+  // 明细表：数值并列，月份模式附较上月环比、主播模式附较均值偏差
+  const badge = (v, base, fmt, upGood) => {
+    if (v == null || !isFinite(v) || base == null || !isFinite(base) || base === 0) return '';
+    const dv = v - base, pct = dv / Math.abs(base) * 100;
+    if (Math.abs(pct) < 0.05) return '<span class="mom-badge none">持平</span>';
+    const up = dv > 0;
+    const good = upGood ? up : !up;
+    return `<span class="mom-badge ${good ? 'up' : 'down'}" title="对比基准 ${(fmt(base))}">${up ? '▲' : '▼'} ${up ? '+' : '−'}${pct.toFixed(1)}%</span>`;
+  };
+  document.getElementById('cmp-table').innerHTML = `<div class="tbl-wrap"><table class="mom-table">
+    <thead><tr><th>${isMonth ? '月份' : '主播'}</th>${mets.map(m => `<th class="num">${m[1]}</th>`).join('')}</tr></thead>
+    <tbody>${(() => {
+      const ordered = isMonth ? aggs.slice().sort((a, b) => a.key < b.key ? -1 : 1) : aggs.slice().sort((a, b) => (b.a.leads || 0) - (a.a.leads || 0));
+      return ordered.map((x, i) => `<tr><td><b>${escHtml(x.label)}</b></td>${mets.map(m => {
+        const v = m[2](x.a);
+        let base = null;
+        if (isMonth && i > 0) base = m[2](ordered[i - 1].a);
+        if (!isMonth) {
+          const vals = ordered.map(o => m[2](o.a)).filter(v2 => v2 != null && isFinite(v2) && v2 !== 0);
+          base = vals.length ? vals.reduce((s, v2) => s + v2, 0) / vals.length : null;
+        }
+        const upGood = !(m[0] === 'cpl' || m[0] === 'baseCost' || m[0] === 'cost');
+        return `<td class="num"><div class="mom-cell"><span class="cur">${(v == null || !isFinite(v)) ? '—' : m[3](v)}</span>${badge(v, base, m[3], upGood)}</div></td>`;
+      }).join('')}</tr>`);
+    })()}</tbody></table></div>`;
+}
+
 /* ============ IP 直播数据 ============ */
 /* IP 直播数据：稿件类内容已统一移到「话术优化稿库」，本页只显示钉钉 IP 数据 */
 function renderIpView() {
@@ -3445,6 +3672,16 @@ function init() {
   })();
 
   document.querySelectorAll('#rank-tabs .tab').forEach(t => t.addEventListener('click', () => { state.rankDim = t.dataset.dim; renderHost(); syncUrlState(); }));
+  // 数据对比页：月份对比 / 主播对比 tab（事件委托，tab 结构在 shell.html 静态写死）
+  const cmpTabsBox = document.getElementById('cmp-tabs');
+  if (cmpTabsBox) cmpTabsBox.addEventListener('click', e => {
+    const t = e.target && e.target.closest ? e.target.closest('.tab') : null;
+    if (!t) return;
+    state.cmpTab = t.dataset.tab === 'host' ? 'host' : 'month';
+    cmpTabsBox.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x.dataset.tab === state.cmpTab));
+    renderCompare();
+    syncUrlState();
+  });
   // 账号 tab 动态生成 + 事件委托：选具体账号 = 同步顶部「账号」筛选；「账号对比」= 对比全部账号
   const accTabsBox = document.getElementById('acc-tabs');
   if (accTabsBox) accTabsBox.addEventListener('click', e => {
